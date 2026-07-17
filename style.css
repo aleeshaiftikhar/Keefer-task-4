@@ -549,7 +549,7 @@ body {
     position: absolute;
     left: 180px;          /* Card ke bilkul left edge se shuru hogi */
     right: 2px;         /* Card ke right edge tak jayegi */
-    bottom: 118px;        /* 👈 Is value se line ko upar ya niche set karein taake yeh button ke center me aa jaye */
+    bottom: 114px;        /* 👈 Is value se line ko upar ya niche set karein taake yeh button ke center me aa jaye */
     height: 1px;         /* Line ki thickness */
     background: #bdb6b6; /* Line ka halka gray color */
     z-index: 1;          /* Line ko background me rakhne ke liye */ 
@@ -578,7 +578,7 @@ body {
     position: absolute;
     left: 1px;          /* Line ka left margin */
     right: 190px;         /* Line ka right margin */
-    bottom: 50px;        /* 👈 Is value ko kam/zyada karke line ko button ke center me align karein */
+    bottom: 49px;        /* 👈 Is value ko kam/zyada karke line ko button ke center me align karein */
     height: 1px;         /* Line ki thickness */
     background: #a89e9e; /* Line ka color */
     z-index: 1;          /* Line ko background me rakhne ke liye */
@@ -603,7 +603,7 @@ body {
     position: absolute;
     left: 16px;          
     right: 190px;         
-    bottom: 34px;        /* 👈 Is value ko kam/zyada karke line ko button ke center me align karein */
+    bottom: 31px;        /* 👈 Is value ko kam/zyada karke line ko button ke center me align karein */
     height: 1px;         
     background: #9e9696; 
     z-index: 1;          
@@ -621,7 +621,7 @@ body {
 /* 4. Third Column Button (Certificates - Learn More) */
 /* 1. Is code me sirf position aur z-index add karein */
 .col-certs .learn-more-btn {
-    width: 42%;             
+    width: 140px;             
     align-self: center;     
     margin-left: 90px;
     position: relative; /* 👈 Add this */
@@ -639,7 +639,7 @@ body {
     position: absolute;
     left: 120px;
     right: 50px;
-    bottom: 82px;       /* 👈 Is value se line ko button ke center me adjust karein */
+    bottom: 77px;       /* 👈 Is value se line ko button ke center me adjust karein */
     height: 1px;
     background: #a39a9a;
     z-index: 1;         /* Line ko peeche rakhne ke liye */
@@ -712,7 +712,7 @@ body {
 .practice-list li {
     background: linear-gradient(to bottom, #857c7c, #7e7e7e); /* Smooth gray gradient */
     border-radius: 4px;
-    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255,255,255,0.2); /* 3D effect + inner border */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255,255,255,0.2); /* 3D effect + inner border */
     position: relative;
     overflow: hidden;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -783,9 +783,9 @@ body {
 
 /* Bottom Title and Placeholder Styles */
 .learn-more-about-title {
-    margin-top: 20px;
+    margin-top: -70px;
     font-size: 8px;                                 
-    padding-top: 22px;        
+    padding-top: -5px;        
     text-align: center;
 }
 
@@ -799,7 +799,7 @@ body {
     font-size: 24px;
     font-weight: bold;
     color: #cec5c5;
-    margin-top: 60px;
+    margin-top: 50px;
     gap: 8px;
     letter-spacing: 2px;
 }
@@ -822,9 +822,9 @@ body {
 
 .center-article p {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Clean sans-serif font */
-    font-size: 13px;               /* Exact copy text size */
+    font-size: 13.5px;               /* Exact copy text size */
     color: #666666;                /* 👈 Thoda lighter soft grey color (image match) */
-    line-height: 1.8;              /* Lines ke darmeyan ka natural spacing */
+    line-height: 2.2;              /* Lines ke darmeyan ka natural spacing */
     margin-bottom: 18px;
     text-align: justify;           /* Dono taraf se barabar alignment */
 }
@@ -847,11 +847,14 @@ body {
 /* Sidebar Headings Styling (e.g. CLIENT TESTIMONIALS) */
 .right-action-item h4 {
     font-family: Georgia, 'Times New Roman', serif; /* Serif font matching image */
-    font-size: 20px;
+    font-size: 22px;
     color: #444;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
     line-height: 1.2;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.1px;
+    text-align: left;
+    margin-left: 60px;
+    margin-top: -20px;
 }
 
 .right-action-item h4 span {
@@ -860,10 +863,13 @@ body {
 
 .right-action-item p {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
+    font-size: 19px;
     color: #444; /* Clean dark grey text */
     margin-bottom: 18px;
-    line-height: 1.4;
+    line-height: 1.2;
+    text-align: left;
+    font-weight: 500;
+     margin-left: 60px;
 }
 
 /* 1. Red Button ("CLICK HERE ▶") with shadow & gradient */
@@ -872,29 +878,23 @@ body {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    
-    /* Rich Red Gradient */
     background: linear-gradient(to bottom, #b30000, #800000);
     color: #ffffff !important;
     text-decoration: none;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 11px;
     font-weight: bold;
-    letter-spacing: 1px; /* Spaced text */
+    letter-spacing: 1px;
     padding: 6px 14px;
     border-radius: 1px;
-    
-    /* Borders for 3D bevel look */
     border-top: 1px solid #d94d4d;
     border-bottom: 1px solid #4d0000;
     
-    position: relative;
-    
-    /* Curved drop-shadow effect at the bottom */
-    box-shadow: 0 8px 6px -6px rgba(0, 0, 0, 0.65);
+    /* Z-Index mapping */
+    position: relative; 
+    z-index: 5;
     transition: transform 0.2s ease, background 0.2s ease;
 }
-
 .red-btn-small span {
     font-size: 9px; /* Small white arrow */
     color: #ffffff;
@@ -908,15 +908,43 @@ body {
 /* 2. Shiny Shadow Separator (Replacing the standard <hr>) */
 .right-sidebar hr {
     border: none;
-    height: 1px;
-    background-color: #ccc;
-    width: 90%;
-    margin: 15px auto 5px auto;
+    height: 2px;
+    background-color: #817676;
+    width: 70%;
+    /* --- CHANGES HERE --- */
+    margin-top: -40px; /* Pulls the line up to align with the middle of the button */
+    margin-bottom:60px; /* Adds breathing room for the content below */
     position: relative;
+    z-index: 1; /* Keeps the line layered behind the button */
+    /* -------------------- */
+}
+.right-sidebar .red-btn-small::before {
+    content: "";
+    position: absolute;
+    z-index: -1; /* Button ke peeche rakhne ke liye */
+    bottom: 0px; /* Shadow ko niche push karne ke liye */
+    left: -23px;   /* Left side se shadow ko bahar nikalne ke liye */
+    width: 55px;
+    height: 25px;
+    /* Soft curved shadow on the left side */
+    background: radial-gradient(ellipse at center, rgba(110, 101, 101, 0.6) 0%, rgba(0, 0, 0, 0) 70%);
+    pointer-events: none;
+    top: -6px;
 }
 
-/* Isse line ke niche curved shadow effect banega */
-.right-sidebar hr::after,
+.right-sidebar .red-btn-small::after {
+    content: "";
+    position: absolute;
+    z-index: -1; /* Button ke peeche rakhne ke liye */
+    bottom: 0px; /* Shadow ko niche push karne ke liye */
+    right: -23px;  /* Right side se shadow ko bahar nikalne ke liye */
+    width: 55px;
+    height: 25px;
+    /* Soft curved shadow on the right side */
+    background: radial-gradient(ellipse at center, rgba(114, 104, 104, 0.6) 0%, rgba(141, 125, 125, 0) 70%);
+    pointer-events: none;
+    top: -6px;
+}
 .follow-shadow::after {
     content: "";
     position: absolute;
@@ -939,8 +967,9 @@ body {
 
 /* Target individual badges for exact sizing */
 .sidebar-badges img[alt="Avvo"] {
-    width: 150px;
+    width: 180px;
     height: auto;
+    margin-bottom: 8px;
 }
 
 .sidebar-badges img[alt="National College"] {
@@ -954,16 +983,41 @@ body {
     text-align: center;
     width: 100%;
     margin-top: 20px;
+    position: relative;
 }
 
 .follow-us h4 {
     font-family: Georgia, 'Times New Roman', serif;
-    font-size: 22px;
+    font-size: 24px;
     color: #444;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.1px;
     margin-bottom: 10px;
 }
-
+/* Follow us ke niche wali line ko target karke margins theek karne ke liye */
+.right-sidebar hr.follow-shadow {
+    margin-top: 10px;    /* Negative margin ko overwrite karke positive spacing di */
+    margin-bottom: 15px; /* Icons ke beech mein space dene ke liye */
+    position: relative;
+    z-index: 1;
+    margin-left: 40px;
+}
+.follow-us::after {
+    content: "";
+    position: absolute;
+    
+    /* Isko follow-us ke title aur hr line ke niche position karne ke liye */
+    top: 45px; /* Agar shadow ko upar/niche karna ho toh is value ko kam ya zyada karein */
+    left: 50%;
+    transform: translateX(-50%);
+    
+    width: 190px; /* Shadow ki width */
+    height: 13px; /* Shadow ki height */
+    
+    /* Soft realistic shadow fade effect */
+    background: radial-gradient(ellipse at top, rgba(70, 60, 60, 0.5) 0%, rgba(0, 0, 0, 0) 70%);
+    pointer-events: none;
+    z-index: 1;
+}
 .follow-us h4 span {
     color: #8b0000;
 }
@@ -1007,7 +1061,7 @@ body {
     background:#3f3f3f;
     color:#fff;
     text-align:center;
-    padding:25px 20px;
+    padding:10px 20px;
 }
 
 .bottom-grey-footer p{
@@ -1095,20 +1149,29 @@ textarea:focus{
                 RESPONSIVE
 ==================================================*/
 
-@media(max-width:992px){
+/* ========================= */
+/* Tablet */
+/* ========================= */
+
+@media (max-width:992px){
 
 .container{
     width:95%;
+    margin:auto;
 }
 
 .main-header{
     flex-direction:column;
+    align-items:center;
     text-align:center;
+    gap:20px;
+    height:auto; /* Fixed: Prevents header overlap */
 }
 
 .header-right{
     text-align:center;
     margin-top:20px;
+    height:auto; /* Fixed: Allows text elements to expand naturally */
 }
 
 .main-nav ul{
@@ -1118,11 +1181,20 @@ textarea:focus{
 
 .hero-section{
     flex-direction:column;
+    align-items:center;
+    gap:30px;
+    height:auto; /* Fixed: Prevents hero banner overflow */
 }
 
 .hero-left,
 .hero-right{
     width:100%;
+    max-width:100%;
+}
+
+.hero-left img{
+    width:100%;
+    height:auto;
 }
 
 .mid-section{
@@ -1140,10 +1212,74 @@ textarea:focus{
 }
 
 }
-
+/* ========================= */
 /* Mobile */
+/* ========================= */
 
-@media(max-width:768px){
+@media (max-width:768px){
+
+/* 1. Global Overflow Fix (Screen se bahir nikalne se rokta hai) */
+body, html {
+    overflow-x: hidden !important;
+    width: 100%OP;
+}
+
+.container {
+    width: 95% !important;
+    margin: auto !important;
+    overflow: hidden !important; /* Forces elements like stamp to stay inside */
+    position: relative !important;
+}
+
+/* 2. Confidential Stamp Fix */
+/* Yeh code un sab elements ko target karega jinke naam/attributes me "confidential" ya "stamp" aata hai */
+[class*="confidential"], 
+[class*="stamp"], 
+[id*="confidential"], 
+[id*="stamp"],
+img[src*="confidential"] {
+    max-width: 80% !important;
+    right: 5px !important;
+    left: auto !important;
+    position: absolute !important;
+    transform: rotate(-15deg) scale(0.8) !important; /* Scale thoda chota kiya taake screen me fit aaye */
+    transform-origin: right center !important;
+}
+
+/* 3. Traffic Violations overlapping fix */
+/* Yeh CSS automatic search karegi har us button/box/link ko jiske content ya class me "traffic", "violation" ya "learn" aata hai */
+[class*="traffic"], 
+[class*="violation"], 
+[class*="learn"],
+[class*="box"],
+a[href*="traffic"], 
+a[href*="violation"] {
+    position: relative !important; /* Absolute position khatam */
+    display: block !important;
+    float: none !important;
+    clear: both !important;
+    width: 100% !important;
+    max-width: 320px !important; /* Adjust according to your box width */
+    margin: 20px auto !important; /* Center align aur niche wale text ko automatic push karega */
+    top: auto !important;
+    left: auto !important;
+    z-index: 10 !important;
+}
+
+/* Agar "Traffic Violations" ke piche paragraph ya heading text chup raha hai, to unko normal position me lane ke liye */
+.center-article, 
+.center-article *, 
+p, 
+h1, 
+h2, 
+h3 {
+    position: relative !important;
+    top: auto !important;
+    z-index: 1 !important;
+    clear: both !important;
+}
+
+/* --- Baqi codes built-in normal formatting ke liye --- */
 
 .nav-toggle{
     display:flex;
@@ -1167,63 +1303,149 @@ textarea:focus{
 }
 
 .main-nav ul li{
+    width:100%;
     border-top:1px solid rgba(255,255,255,.2);
     border-left:none;
 }
 
 .main-nav ul li a{
+    display:block;
     text-align:center;
+    padding:15px;
 }
 
+/* Hero */
+.hero-section{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+    height:auto;
+}
+
+.hero-left,
+.hero-right{
+    width:100%;
+    max-width:100%;
+    margin:0;
+    padding:10px;
+}
+
+.hero-left img{
+    width:100%;
+    height:auto;
+}
+
+/* Text */
 .phone-number{
-    font-size:38px;
+    font-size:30px;
+    line-height:1.3;
+    text-align:center;
+    margin:10px 0;
 }
 
 .call-us{
-    font-size:22px;
+    font-size:18px;
+    text-align:center;
+    margin-top:10px;
 }
 
 .hero-btn{
+    width:100%;
+    max-width:300px;
     font-size:16px;
 }
 
+/* Form */
 .form-header h3{
     font-size:22px;
+    margin:0;
+    text-align:center;
 }
 
+.form-intro{
+    text-align:center;
+}
+
+.case-form{
+    width:100%;
+}
+
+.form-row{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-row label{
+    width:100%;
+    text-align:left;
+    padding:0;
+    margin-bottom:5px;
+}
+
+.form-row input,
+.form-row textarea{
+    width:100%;
+}
+
+/* Content */
 .center-article h1{
     font-size:28px;
+    text-align:center;
 }
 
 .mid-col h3{
     font-size:22px;
+    text-align:center;
 }
 
 }
-
+/* ========================= */
 /* Small Mobile */
+/* ========================= */
 
-@media(max-width:480px){
+@media (max-width:480px){
+
+.container{
+    width:95%;
+}
 
 .logo img{
-    width:250px;
+    width:200px;
+    max-width:100%;
 }
 
 .phone-number{
     font-size:30px;
 }
 
+.call-us{
+    font-size:18px;
+}
+
 .sub-phone{
     font-size:16px;
 }
 
+.hero-btn{
+    width:100%;
+}
+
 .bottom-grey-footer ul{
     flex-direction:column;
+    align-items:center;
     gap:12px;
 }
 
 .social-icons{
+    justify-content:center;
     flex-wrap:wrap;
+    gap:10px;
+}
+
+img{
+    max-width:100%;
+    height:auto;
 }
 
 }
