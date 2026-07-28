@@ -1,6 +1,6 @@
-/*==================================================
-                CSS RESET
-==================================================*/
+/*
+                CSS 
+*/
 
 * {
     box-sizing: border-box;
@@ -35,7 +35,7 @@ body {
     height: 160px;
 }
 .logo {
-    height: 100%; /* Logo container ko poori header height de di */
+    height: 100%; 
     display: flex;
     align-items: center;
 }
@@ -54,7 +54,7 @@ body {
     color: #8b1c1c;
     font-weight: 900;
     font-size: 27px;
-    border-bottom: 4px solid #5a5a5a; /* Grey line apply karne ke liye */
+    border-bottom: 4px solid #5a5a5a; 
     padding-bottom: 2px;
 }
 
@@ -78,7 +78,7 @@ body {
 }
 
 .nav-toggle {
-    display: none; /* Hidden on desktop */
+    display: none; 
     color: white;
     font-weight: bold;
     padding: 12px;
@@ -96,7 +96,7 @@ body {
 .main-nav ul {
     list-style: none;
     display: flex;
-    justify-content: flex-end; /* <--- YEH LINE buttons ko right side par move kar degi */
+    justify-content: flex-end; 
     padding: 0;
     margin: 0;
 }
@@ -125,7 +125,7 @@ body {
     background-color: #fcfafa;
     gap: 15px;
 }
-/*================ LEFT HERO =================*/
+/* LEFT HERO */
 
 .hero-left{
     width:55%;
@@ -138,13 +138,13 @@ body {
     display:block;
     box-shadow:0 0 10px rgba(0,0,0,.25);
 }
-/*================ RIGHT HERO =================*/
+/* RIGHT HERO */
 
 /* Container Box */
 /* --- CONTAINER & HEADER --- */
 .hero-right {
     width: 100%;
-    max-width: 580px; /* Prevents stretching */
+    max-width: 580px; 
     background: #e2e2e2 url("form_bg.jpg") no-repeat center;
     background-size: cover;
     border: 1px solid #dcdcdc;
@@ -203,15 +203,15 @@ body {
     display: flex;
     flex-direction: column;
     gap: 4px;
-    position: relative; /* Allows the stamp to be positioned absolutely relative to this box */
+    position: relative; 
     margin-top: -10px;
 }
 
-/* Default behavior for the input rows (Name, Email, Phone) */
+
 .case-form .form-row {
     display: flex;
     align-items: center;
-    width: 55%; /* Limits width to the left side, leaving room for the stamp */
+    width: 55%; 
 }
 
 .form-row label {
@@ -234,10 +234,10 @@ body {
     box-sizing: border-box;
 }
 
-/* Target only the 4th row (the Textarea row) to force it to be 100% width */
+
 .case-form .form-row:nth-of-type(4) {
     width: 100%;
-    display: block; /* Break out of default row styling */
+    display: block; 
     margin-top: 10px;
 }
 
@@ -253,20 +253,20 @@ body {
     box-sizing: border-box;
 }
 .case-form .form-row textarea::placeholder {
-    color:rgb(97, 90, 90);        /* Change placeholder text color */
+    color:rgb(97, 90, 90);       
     font-size: 16px;  
     font-weight: bold;
 }
 /* --- CONFIDENTIAL STAMP --- */
 .confidential-stamp { 
     position: absolute;
-    right: 1px;          /* Positions stamp perfectly on the right side */
+    right: 1px;          
     top: 25px;   
     left: 310px;          
-    width: 210px;         /* Match scale of second image */
+    width: 210px;         
     height: auto;
-    transform: rotate(-347deg); /* Exact angle tilt */
-    pointer-events: none; /* Allows user to click inputs beneath if there's overlap */
+    transform: rotate(-347deg); 
+    pointer-events: none; 
 }
 
 /* --- FOOTER ALIGNMENTS --- */
@@ -302,9 +302,9 @@ body {
 .red-btn span {
     font-size: 10px;
 }
-/*==================================================
+/*
                 MIDDLE SECTION
-==================================================*/
+*/
 
 .mid-section{
     display:flex;
@@ -373,9 +373,9 @@ body {
     object-fit:contain;
 }
 
-/*==================================================
+/*
                 CENTER COLUMN
-==================================================*/
+*/
 
 .col-center{
     gap:10px;
@@ -389,11 +389,11 @@ body {
     padding-bottom:16px;
     position: relative;
 }
-/* Target the laptop image in the first row to make it larger */
+
 .col-center .sub-row:first-of-type .mid-icon {
-    width: 185px;       /* 👈 Increased from 110px. Adjust this value to make it bigger or smaller */
-    max-width: 200px;   /* Prevents restriction */
-    margin-top: -5px;  /* Adjusts the vertical positioning to balance the larger size */
+    width: 185px;       
+    max-width: 200px;   
+    margin-top: -5px;  
     height: 140px;
     margin-left: 15px;
 }
@@ -425,29 +425,29 @@ body {
     margin-top: -5px;
     line-height: 1.2;
 }
-/* Target only the Law Book image in the second sub-row */
+
 .col-center .sub-row:last-of-type img,
 .col-center .sub-row:last-of-type .mid-icon {
-    width: 166px;       /* 👈 Is value ko badha/ghata kar aap image ka size chhota-bada kar sakte hain */
-    height: 100%;       /* Aspect ratio maintain rakhne ke liye */
-    margin-top: 5px;   /* Vertical alignment adjust karne ke liye */
+    width: 166px;       
+    height: 100%;       
+    margin-top: 5px;   
 }
-/* Target only the paragraph inside the second sub-row (Case Results) */
+
 .col-center .sub-row:last-of-type .sub-row-text p {
-    color: #706a6a;        /* Text ka rang badalne ke liye */
-    font-size: 17px;       /* Size chhota/bada karne ke liye */
-    font-weight: 700;     /* Bold karne ke liye */
-    line-height: 1.1;      /* Line spacing control karne ke liye */
-    margin-top: -5px;      /* Gap set karne ke liye */
+    color: #706a6a;        
+    font-size: 17px;       
+    font-weight: 700;     
+    line-height: 1.1;      
+    margin-top: -5px;     
 }
 .col-center hr, 
 .col-center .separator, 
 .col-center .line {
-    display: none !important; /* 👈 Yeh kisi bhi extra line element ko gayab kar dega */
+    display: none !important; 
 }
-/*==================================================
+/*
             CERTIFICATES COLUMN
-==================================================*/
+*/
 
 .col-certs{
     justify-content:flex-start;
@@ -525,13 +525,13 @@ body {
 
 /* 1. First Column Button (Charged with DUI) */
 .col-dui .red-btn-small {
-    width: 140px;             /* Is value ko badha/ghata kar button chhota-bada karein */
+    width: 140px;             
     align-self: flex-start;
     margin-left: 200px; 
-    margin-bottom: 60px;     /* Is value ko kam karne se button upar chala jayega */
+    margin-bottom: 60px;     
     flex: none;
     position: relative;
-    z-index: 2;              /* Line ke upar rakhne ke liye taake line button ke peeche chhup jaye */
+    z-index: 2;              
 }
 
 /*==================================================
@@ -547,12 +547,12 @@ body {
 .col-dui::after {
     content: "";
     position: absolute;
-    left: 180px;          /* Card ke bilkul left edge se shuru hogi */
-    right: 2px;         /* Card ke right edge tak jayegi */
-    bottom: 114px;        /* 👈 Is value se line ko upar ya niche set karein taake yeh button ke center me aa jaye */
-    height: 1px;         /* Line ki thickness */
-    background: #bdb6b6; /* Line ka halka gray color */
-    z-index: 1;          /* Line ko background me rakhne ke liye */ 
+    left: 180px;          
+    right: 2px;         
+    bottom: 114px;        
+    height: 1px;         
+    background: #bdb6b6; 
+    z-index: 1;          
     pointer-events: none;
 }
 
@@ -567,7 +567,7 @@ body {
     align-items: center;
     gap: 12px;
     padding-bottom: 16px;
-    position: relative; /* 👈 Yeh position: relative hona zaroori hai */
+    position: relative; 
 }
 
 /* --- TOP ROW (LAW BLOG) LINE & BUTTON --- */
@@ -576,12 +576,12 @@ body {
 .col-center .sub-row:first-of-type::after {
     content: "";
     position: absolute;
-    left: 1px;          /* Line ka left margin */
-    right: 190px;         /* Line ka right margin */
-    bottom: 49px;        /* 👈 Is value ko kam/zyada karke line ko button ke center me align karein */
-    height: 1px;         /* Line ki thickness */
-    background: #a89e9e; /* Line ka color */
-    z-index: 1;          /* Line ko background me rakhne ke liye */
+    left: 1px;          
+    right: 190px;         
+    bottom: 49px;        
+    height: 1px;         
+    background: #a89e9e; 
+    z-index: 1;         
 }
 
 /* Law Blog Button */
@@ -590,8 +590,8 @@ body {
     align-self: flex-start;
     margin-left: 65px;
     margin-top: 10px;
-    position: relative;  /* Required for z-index */
-    z-index: 2;          /* Button ko line ke upar lane ke liye */
+    position: relative;  
+    z-index: 2;          
 }
 
 
@@ -603,7 +603,7 @@ body {
     position: absolute;
     left: 16px;          
     right: 190px;         
-    bottom: 31px;        /* 👈 Is value ko kam/zyada karke line ko button ke center me align karein */
+    bottom: 31px;        
     height: 1px;         
     background: #9e9696; 
     z-index: 1;          
@@ -624,14 +624,14 @@ body {
     width: 140px;             
     align-self: center;     
     margin-left: 90px;
-    position: relative; /* 👈 Add this */
-    z-index: 2;         /* 👈 Add this (taake button line ke upar aa jaye) */
+    position: relative; 
+    z-index: 2;       
     margin-top: 5px;
 }
 
 /* 2. Aur iske sath yeh line ka code niche paste kar dein */
 .col-certs {
-    position: relative; /* 👈 Parent container ko relative banana zaroori hai */
+    position: relative; 
 }
 
 .col-certs::after {
@@ -639,27 +639,27 @@ body {
     position: absolute;
     left: 120px;
     right: 50px;
-    bottom: 77px;       /* 👈 Is value se line ko button ke center me adjust karein */
+    bottom: 77px;       
     height: 1px;
     background: #a39a9a;
-    z-index: 1;         /* Line ko peeche rakhne ke liye */
+    z-index: 1;         
 }
 /* 1. Divider ka outer container */
 .divider {
     display: flex;
-    justify-content: center;  /* Image ko horizontally center rakhne ke liye */
+    justify-content: center;  
     align-items: center;
-    width: 100%;             /* Pure container ki width */
-    margin: 20px 0;          /* 👈 Upar aur neeche se spacing control karne ke liye (Change as needed) */
+    width: 100%;             
+    margin: 20px 0;          
     padding: 0;
 }
 
 /* 2. Divider ki actual Image ko control karne ke liye */
 .divider img {
-    width: 100%;              /* 👈 Is value se line ki length choti-badi hogi (e.g., 50%, 100%, ya 300px) */
-    max-width: 1400px;        /* 👈 Boht zyada badi screen par line ko hadd se zyada phailne se rokne ke liye */
-    height: auto;            /* Aspect ratio kharab na ho */
-    opacity: 8;            /* 👈 Agar line ko thoda light ya transparent karna chahein (0 se 1 tak) */
+    width: 100%;              
+    max-width: 1400px;        
+    height: auto;            
+    opacity: 8;            
     margin-top: -60px;
 }
 /*==================================================
@@ -689,11 +689,11 @@ body {
     color: #444;
     margin-bottom: 20px;
     padding-bottom: 1px;
-    text-align: left; /* Title ko center karne ke liye */
+    text-align: left; 
 }
 
 .left-sidebar h3 span {
-    color: #8b0000; /* Dark Red color for second word */
+    color: #8b0000; 
 }
 
 /* Main Practice List Container */
@@ -703,16 +703,16 @@ body {
     margin: 0 0 30px 0;
     display: flex;
     flex-direction: column;
-    gap: 15px; /* Boxes ke darmeyan ka gap */
+    gap: 15px; 
     max-width: 265px;
     height: 45%;
 }
 
 /* 1. Gray Box Style */
 .practice-list li {
-    background: linear-gradient(to bottom, #857c7c, #7e7e7e); /* Smooth gray gradient */
+    background: linear-gradient(to bottom, #857c7c, #7e7e7e); 
     border-radius: 4px;
-    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255,255,255,0.2); /* 3D effect + inner border */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255,255,255,0.2); 
     position: relative;
     overflow: hidden;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
@@ -725,18 +725,18 @@ body {
     left: 0;
     top: 0;
     bottom: 0;
-    width: 12px; /* Red bar ki width */
-    background: linear-gradient(to bottom, #8b0000, #5a0000); /* Rich red gradient */
+    width: 12px; 
+    background: linear-gradient(to bottom, #8b0000, #5a0000); 
     border-right: 1px solid rgba(0,0,0,0.1);
 }
 
 /* 2. Anchor Layout Inside Box */
 .practice-list li a {
     display: flex;
-    flex-direction: column; /* Text aur link ko vertical chain mein lene ke liye */
+    flex-direction: column; 
     justify-content: space-between;
     text-decoration: none;
-    padding: 18px 15px 12px 28px; /* Left se spacing taake red line se door rahe */
+    padding: 18px 15px 12px 28px; 
 }
 
 /* Primary Text (DUI & DWI, RECKLESS DRIVING, etc.) */
@@ -751,11 +751,11 @@ body {
 
 /* 3. Right-Bottom "LEARN MORE ▶" Arrow Link */
 .practice-list .learn-arrow {
-    align-self: flex-end; /* Line ko right-bottom corner mein push karne ke liye */
+    align-self: flex-end; 
     font-size: 14px;
     color: #ffffff;
     letter-spacing: 0.5px;
-    margin-top: 8px; /* Spacing from heading text */
+    margin-top: 8px; 
     font-weight: bold;
     text-shadow: none;
     display: flex;
@@ -771,14 +771,14 @@ body {
 /* Sirf red-arrow class wala arrow red hoga */
 .practice-list li a .red-arrow {
     color: #7c1717 !important;
-    margin-left: 3px; /* Thoda sa gap dene ke liye */
+    margin-left: 3px; 
 }
 
 /* 4. Box Hover States */
 .practice-list li:hover {
-    transform: translateY(-2px); /* Lift-up shadow effect on hover */
+    transform: translateY(-2px); 
     box-shadow: 0 6px 10px rgba(0, 0, 0, 0.75);
-    background: linear-gradient(to bottom, #8f8f8f, #6d6d6d); /* Hover par thoda dark gradient */
+    background: linear-gradient(to bottom, #8f8f8f, #6d6d6d); 
 }
 
 /* Bottom Title and Placeholder Styles */
@@ -811,22 +811,22 @@ body {
 }
 
 .center-article h1 {
-    font-family: Georgia, 'Times New Roman', serif; /* Image jaisa elegant look serif font */
-    font-size: 28px;               /* Width ke hisab se text size perfect rakhne ke liye */
-    color: #444444;                /* 👈 Red ki jagah dark charcoal color (exact image match) */
+    font-family: Georgia, 'Times New Roman', serif; 
+    font-size: 28px;               
+    color: #444444;               
     margin-bottom: 25px;
     font-weight: bold;
     letter-spacing: 0.5px;
-    /* border-bottom aur padding-bottom ko remove kar diya kyunki image me line nahi hai */
+
 }
 
 .center-article p {
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Clean sans-serif font */
-    font-size: 13.5px;               /* Exact copy text size */
-    color: #666666;                /* 👈 Thoda lighter soft grey color (image match) */
-    line-height: 2.2;              /* Lines ke darmeyan ka natural spacing */
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
+    font-size: 13.5px;               
+    color: #666666;                
+    line-height: 2.2;              
     margin-bottom: 18px;
-    text-align: justify;           /* Dono taraf se barabar alignment */
+    text-align: justify;           
 }
 
 /*================ RIGHT SIDEBAR =================*/
@@ -835,7 +835,7 @@ body {
     width: 25%;
     display: flex;
     flex-direction: column;
-    align-items: center; /* Pure content ko center align rakhne ke liye */
+    align-items: center; 
     text-align: center;
 }
 
@@ -846,7 +846,7 @@ body {
 
 /* Sidebar Headings Styling (e.g. CLIENT TESTIMONIALS) */
 .right-action-item h4 {
-    font-family: Georgia, 'Times New Roman', serif; /* Serif font matching image */
+    font-family: Georgia, 'Times New Roman', serif; 
     font-size: 22px;
     color: #444;
     margin-bottom: 6px;
@@ -858,13 +858,13 @@ body {
 }
 
 .right-action-item h4 span {
-    color: #8b0000; /* Rich Dark Red */
+    color: #8b0000;
 }
 
 .right-action-item p {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 19px;
-    color: #444; /* Clean dark grey text */
+    color: #444; 
     margin-bottom: 18px;
     line-height: 1.2;
     text-align: left;
@@ -912,18 +912,18 @@ body {
     background-color: #817676;
     width: 70%;
     /* --- CHANGES HERE --- */
-    margin-top: -40px; /* Pulls the line up to align with the middle of the button */
-    margin-bottom:60px; /* Adds breathing room for the content below */
+    margin-top: -40px; 
+    margin-bottom:60px; 
     position: relative;
-    z-index: 1; /* Keeps the line layered behind the button */
+    z-index: 1; 
     /* -------------------- */
 }
 .right-sidebar .red-btn-small::before {
     content: "";
     position: absolute;
-    z-index: -1; /* Button ke peeche rakhne ke liye */
-    bottom: 0px; /* Shadow ko niche push karne ke liye */
-    left: -23px;   /* Left side se shadow ko bahar nikalne ke liye */
+    z-index: -1; 
+    bottom: 0px; 
+    left: -23px;   
     width: 55px;
     height: 25px;
     /* Soft curved shadow on the left side */
@@ -935,9 +935,9 @@ body {
 .right-sidebar .red-btn-small::after {
     content: "";
     position: absolute;
-    z-index: -1; /* Button ke peeche rakhne ke liye */
-    bottom: 0px; /* Shadow ko niche push karne ke liye */
-    right: -23px;  /* Right side se shadow ko bahar nikalne ke liye */
+    z-index: -1; 
+    bottom: 0px; 
+    right: -23px;  
     width: 55px;
     height: 25px;
     /* Soft curved shadow on the right side */
@@ -995,8 +995,8 @@ body {
 }
 /* Follow us ke niche wali line ko target karke margins theek karne ke liye */
 .right-sidebar hr.follow-shadow {
-    margin-top: 10px;    /* Negative margin ko overwrite karke positive spacing di */
-    margin-bottom: 15px; /* Icons ke beech mein space dene ke liye */
+    margin-top: 10px;    
+    margin-bottom: 15px; 
     position: relative;
     z-index: 1;
     margin-left: 40px;
@@ -1006,7 +1006,7 @@ body {
     position: absolute;
     
     /* Isko follow-us ke title aur hr line ke niche position karne ke liye */
-    top: 45px; /* Agar shadow ko upar/niche karna ho toh is value ko kam ya zyada karein */
+    top: 45px; 
     left: 50%;
     transform: translateX(-50%);
     
@@ -1145,307 +1145,3040 @@ textarea:focus{
     box-shadow:0 0 5px rgba(139,0,0,.35);
 }
 
-/*==================================================
-                RESPONSIVE
-==================================================*/
+/* ==========================================================
+   PART 6
+   PROFESSIONAL RESPONSIVE CSS
+==========================================================*/
+/* =========================
+   1200px
+=========================*/
 
-/* ========================= */
-/* Tablet */
-/* ========================= */
+@media (max-width:1200px){
 
-@media (max-width:992px){
+/* ================= CONTAINER ================= */
 
-.container{
-    width:95%;
-    margin:auto;
+/* ================= HEADER OVERLAP FIX ================= */
+
+/* ==========================================
+   HEADER & LOGO UPDATES
+   ========================================== */
+
+/* Top header container */
+.main-header, 
+.header-container, 
+header {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    position: relative !important;
+    height: auto !important;
+    min-height: auto !important;
+    padding: 0 !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
 }
 
-.main-header{
-    flex-direction:column;
-    align-items:center;
-    text-align:center;
-    gap:20px;
-    height:auto; /* Fixed: Prevents header overlap */
+/* Logo Wrapper - Full Width and Edge Alignment inside container */
+.main-header .logo,
+.logo {
+    width: 100% !important;
+    max-width: 100% !important;
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 0 !important; /* Extra bottom gap/space khatam karne ke liye */
+    box-sizing: border-box !important;
+    overflow: hidden !important;
 }
 
-.header-right{
-    text-align:center;
-    margin-top:20px;
-    height:auto; /* Fixed: Allows text elements to expand naturally */
+/* Logo Image - Border to Border Display */
+.main-header .logo img,
+.logo img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    object-fit: contain !important;
+    border: none !important;
+    box-sizing: border-box !important;
 }
 
-.main-nav ul{
-    flex-wrap:wrap;
-    justify-content:center;
+/* ==========================================
+   CALL US & PHONE SECTION
+   ========================================== */
+
+.call-us-container, 
+.header-right,
+.call-us, 
+.phone-number,
+.sub-phone {
+    position: static !important;
+    float: none !important;
+    display: block !important;
+    text-align: center !important;
+    width: 100% !important;
+    margin: 4px 0 !important;
+    z-index: 1 !important;
+    box-sizing: border-box !important;
 }
+
+.phone-number {
+    font-size: 28px !important;
+    font-weight: bold !important;
+    color: #000000 !important;
+}
+
+/* ==========================================
+   NAVIGATION BAR
+   ========================================== */
+
+.main-nav, 
+#main-nav, 
+.nav-menu, 
+ul.nav, 
+.menu-container {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+    clear: both !important;
+    
+    width: 100% !important;
+    margin-top: 15px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    background-color: #800000 !important;
+    z-index: 10 !important;
+    box-sizing: border-box !important;
+}
+
+/* Nav Links Styling */
+.main-nav a, 
+.nav-menu a, 
+ul.nav li a {
+    display: block !important;
+    width: 100% !important;
+    padding: 12px 0 !important;
+    text-align: center !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    box-sizing: border-box !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+/* ================= HERO ================= */
 
 .hero-section{
-    flex-direction:column;
-    align-items:center;
-    gap:30px;
-    height:auto; /* Fixed: Prevents hero banner overflow */
+    gap:20px;
+    padding:25px;
+}
+
+.hero-left{
+    flex:1.3;
+}
+
+.hero-right{
+    flex:1;
+    padding:20px;
+}
+
+.hero-banner{
+    width:100%;
+}
+
+.form-header h3{
+    font-size:28px;
+}
+
+.blue-text{
+    font-size:34px;
+}
+
+.form-row label{
+    width:85px;
+    font-size:15px;
+}
+
+.form-row input{
+    height:40px;
+}
+
+.form-row textarea{
+    height:120px;
+}
+/* Form row container ko inline (side-by-side) flex banayein */
+.case-form .form-row {
+    display: flex !important;
+    flex-direction: row !important;      /* Label aur input aamne-saamne aayenge */
+    align-items: center !important;       /* Vertical alignment center */
+    justify-content: flex-start !important;
+    width: 100% !important;
+    margin-bottom: 8px !important;       /* Rows ke beech spacing */
+}
+
+/* Label ka width control - text ko ek barabar align rakhega */
+.case-form .form-row label {
+    display: inline-block !important;
+    width: 65px !important;              /* Label ki fixed space */
+    min-width: 65px !important;
+    font-size: 18px !important;
+    font-weight: bold !important;
+    text-align: left !important;
+    margin: 0 !important;
+    padding-right: 5px !important;
+}
+.case-form .form-row input {
+    flex: none !important;           /* Width ko auto-stretch hone se rokega */
+    width: 180px !important;         /* Yahan se length choti/badi karein (e.g. 130px - 150px) */
+    max-width: 60% !important;
+    height: 26px !important;         /* Box ki height */
+    padding: 2px 6px !important;
+    box-sizing: border-box !important;
+}
+.confidential-stamp{
+    width:140px;
+    top:110px;
+    right:15px;
+    transform: rotate(-347deg) !important; 
+}
+
+/* ================= MID SECTION ================= */
+
+/* Container ko center mein align karne ke liye */
+.mid-section {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    gap: 20px;
+    padding: 25px 15px;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* Har column ko centered layout dena */
+.mid-col,
+.col-dui,
+.col-center,
+.col-certs {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+}
+
+/* Headings aur Paragraphs ka text alignment */
+.mid-col h3, 
+.mid-col h4, 
+.mid-col p {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.mid-col h3 {
+    font-size: 26px;
+}
+
+.mid-col p {
+    font-size: 15px;
+}
+
+/* Internal Rows & Content centering */
+.col-content,
+.sub-row {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    width: 100% !important;
+}
+
+/* Icons, Badges & Buttons ko center align karna */
+.mid-icon {
+    width: 80px;
+    display: block !important;
+    margin: 10px auto !important;
+}
+
+.cert-badge {
+    width: 120px;
+    display: inline-block !important;
+    margin: 5px !important;
+}
+
+.certs-header {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 10px;
+    width: 100% !important;
+}
+
+.red-btn-small {
+    margin: 10px auto !important;
+    display: inline-block !important;
+}
+/* ================= MAIN CONTENT ================= */
+
+/* Main Layout Container to Stack Vertically and Center */
+.main-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    gap: 25px;
+    padding: 25px 15px;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* Sidebars and Article full-width and centered */
+.left-sidebar,
+.center-article,
+.right-sidebar {
+    flex: 1 1 100% !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+}
+
+/* Headings and Paragraphs Centering */
+.left-sidebar h3,
+.center-article h1,
+.center-article p,
+.right-sidebar h4 {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.left-sidebar h3 {
+    font-size: 24px;
+}
+
+.center-article h1 {
+    font-size: 30px;
+}
+
+.center-article p {
+    font-size: 15px;
+}
+
+/* Practice List & Buttons Centering */
+.practice-list {
+    width: 100% !important;
+    max-width: 320px; /* Optional: buttons ko zyada chauda hone se rokey ga */
+    padding: 0 !important;
+    margin: 0 auto !important;
+    list-style: none !important;
+}
+
+.practice-list li {
+    width: 100% !important;
+    margin-bottom: 10px !important;
+}
+
+.practice-list a {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 15px !important;
+    font-size: 15px !important;
+    box-sizing: border-box !important;
+    margin: 0 auto !important;
+}
+
+/* ==========================================
+   LEARN MORE ABOUT & MENU AREA PLACEHOLDER
+   ========================================== */
+
+.learn-more-about-title {
+    text-align: center !important;
+    font-size: 22px !important;
+    margin-top: 25px !important;
+    margin-bottom: 15px !important;
+    width: 100% !important;
+    display: block !important;
+}
+
+.menu-area-placeholder {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 320px !important;
+    min-height: 100px !important;
+    background-color: #f4f4f4 !important;
+    
+    margin: 0 auto 20px auto !important;
+    padding: 15px !important;
+    box-sizing: border-box !important;
+}
+
+.menu-area-placeholder span {
+    display: block !important;
+    font-size: 15px !important;
+    font-weight: bold !important;
+    color: #c0b0b0 !important;
+    text-align: center !important;
+    line-height: 1.4 !important;
+}
+/* Social Icons & Badges Alignment */
+.sidebar-badges,
+.social-icons {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 10px;
+    width: 100% !important;
+}
+.right-action-item h4{
+    font-size:22px;
+}
+
+.sidebar-badges img:first-child{
+    width:150px;
+}
+
+.sidebar-badges img:last-child{
+    width:120px;
+}
+
+/* ================= FOOTER ================= */
+
+.bottom-grey-footer{
+    padding:20px;
+}
+
+.bottom-grey-footer p{
+    font-size:13px;
+}
+
+.bottom-grey-footer ul{
+    gap:15px;
+}
+
+}
+@media (min-width:1076px) and (max-width:1200px) {
+
+     /* --- Header Section --- */
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .header-right {
+        text-align: center;
+    }
+
+    /* --- Navigation Menu Fix --- */
+    .main-nav ul, 
+    .nav-menu ul, 
+    ul.nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        list-style: none;
+        margin: 0;
+        padding: 5px 0;
+        width: 100%;
+        gap: 10px 15px; /* Links ke beech proper gap */
+    }
+
+    .main-nav a, 
+    .nav-menu a, 
+    ul.nav li a {
+        display: inline-block;
+        font-size: 24px !important; /* Font size chota kiya taake mix na ho */
+        font-weight: 600;
+        padding: 6px 10px !important;
+        color: #ffffff;
+        text-decoration: none;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    /* --- Hero Section --- */
+    /* --- Hero Section (Side-by-Side Layout) --- */
+.hero-section {
+    display: flex !important;
+    flex-direction: row !important; /* Stack hone ke bajaye side-by-side layega */
+    width: 100% !important;
+    gap: 15px !important;
+    align-items: stretch !important; /* Dono boxes ki height same rakhega */
 }
 
 .hero-left,
-.hero-right{
-    width:100%;
-    max-width:100%;
+.hero-right {
+    width: 50% !important; /* Half-half width split */
+    max-width: 50% !important;
+    box-sizing: border-box !important;
 }
 
-.hero-left img{
-    width:100%;
-    height:auto;
+.hero-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Image ko box me stretch kiye bina fit rakhega */
 }
 
-.mid-section{
-    flex-direction:column;
+.hero-right {
+    padding: 15px !important;
+    min-height: auto;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
 }
 
-.main-content{
-    flex-direction:column;
+.hero-right h3 {
+    font-size: 18px !important;
+    line-height: 1.2 !important;
+    margin-bottom: 6px !important;
+    text-align: center !important;
+}
+
+.hero-right p {
+    font-size: 11px !important;
+    margin-bottom: 10px !important;
+    text-align: center !important;
+}
+
+/* --- Form Fields Fix for Side-by-Side --- */
+.case-form .form-row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    margin-bottom: 6px !important;
+    width: 100% !important;
+}
+
+.case-form .form-row label {
+    width: 55px !important;
+    min-width: 55px !important;
+    font-size: 11px !important;
+    font-weight: bold !important;
+}
+
+.case-form .form-row input {
+    width: 100% !important;
+    height: 26px !important;
+    font-size: 11px !important;
+    padding: 2px 6px !important;
+    box-sizing: border-box !important;
+}
+
+.case-form textarea {
+    width: 100% !important;
+    height: 55px !important;
+    font-size: 11px !important;
+    padding: 6px !important;
+    box-sizing: border-box !important;
+    margin-top: 4px !important;
+}
+
+.case-form .red-btn,
+.case-form button,
+.case-form input[type="submit"] {
+    width: 100% !important;
+    padding: 8px !important;
+    font-size: 13px !important;
+    margin-top: 8px !important;
+}
+/* ==========================================
+   MID SECTION MAIN CONTAINER (GRID)
+   ========================================== */
+body .mid-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: start;
+}
+
+/* ==========================================
+   1. CHARGED WITH DUI (Top-Left Block)
+   ========================================== */
+body .col-dui {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+}
+
+body .col-dui h3 {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: left !important;
+    margin: 0 0 4px 0;
+}
+
+body .col-dui h4 {
+    font-size: 20px;
+    color: #8b0000;
+    text-align: left !important;
+    margin: 0 0 8px 0;
+}
+
+/* Paragraph Text Controls */
+body .col-dui .col-content p {
+    font-size: 20px;
+    line-height: 1.3;
+    text-align: left !important;
+    margin: 0 0 6px 0; /* Image ke paas laane ke liye gap kam kiya */
+    padding: 0;
+}
+
+/* Clipboard Image Control */
+body .col-dui img.mid-icon {
+    display: block;
+    width: 15% !important;
+    max-width: 100px; /* Resize icon size */
+    height: auto;
+    margin-top: 4px;   /* Text se thora gap */
+    margin-bottom: 12px; /* Button se gap */
+    align-self: flex-start;
+}
+
+body .col-dui .red-btn-small {
+    align-self: flex-start;
+}
+
+/* ==========================================
+   1. CHARGED WITH DUI (Top-Left Block)
+   ========================================== */
+body .col-dui {
+ display: flex;
+ flex-direction: column;
+align-items: flex-start;
+ padding: 10px;
+}
+
+body .col-dui h3 {
+ font-size: 24px;
+ font-weight: bold;
+ text-align: left !important;
+ margin: 0 0 1px 0;
+}
+
+body .col-dui h4 {
+     font-size: 20px;
+ color: #8b0000;
+ text-align: left !important;
+ margin: 0 0 4px 0;
+}
+
+/* Paragraph Text Controls */
+body .col-dui .col-content p {
+     font-size: 20px;
+line-height: 1;
+text-align: left !important;
+margin: 0 0 -20px 0; /* Image ke paas laane ke liye gap kam kiya */
+ padding: 0;
+}
+
+/* Clipboard Image Control */
+body .col-dui img.mid-icon {
+ display: block;
+width: 20%;
+max-width: 100px; /* Resize icon size */
+height: auto;
+ margin-top: 4px; /* Text se thora gap */
+margin-bottom: 12px; /* Button se gap */
+ align-self: flex-start;
+}
+
+body .col-dui .red-btn-small {
+ align-self: flex-start;
+}
+
+
+/* ==========================================
+   2 & 3. BLOG AND CASE RESULTS (Nested Rows)
+   ========================================== */
+body .col-center {
+ display: flex;
+ flex-direction: column;
+gap: 20px;
+ padding: 10px;
+ height: 100%;
+}
+
+/* Sub-row (Jisme text, image, aur button hain) */
+body .col-center .sub-row {
+ display: flex;
+ flex-direction: column; /* Sab kuch vertical line me lane ke liye */
+ align-items: center; /* Center align ke liye */
+ text-align: center;
+}
+
+body .col-center .sub-row-text {
+ text-align: center;
+ margin-bottom: 15px;
+}
+
+body .col-center h3 {
+     font-size: 26px;
+ margin: 0 0 10px 0;
+}
+
+body .col-center p {
+ font-size: 20px;
+ margin: 0 0 8px 0;
+}
+
+/* Picture ko 1st priority aur button se pehle lane ke liye order */
+body .col-center img.mid-icon {
+ order: 1; 
+ max-width: 140px; /* Is value ko height adjust karne ke liye badha/ghata sakte hain */
+  height: auto;
+ margin-bottom: 15px;
+}
+
+/* Button (CLICK HERE) ko image ke neeche bhejane ke liye */
+body .col-center a, 
+body .col-center button,
+body .col-center .btn {
+order: 2; /* Image (order 1) ke neeche aayega */
+margin-top: 5px;
+}
+
+/* ==========================================
+   CERTIFICATES & CREDENTIALS (Sahi Position & Height Control)
+   ========================================== */
+body .col-certs {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+    margin-top: 0 !important; /* -600px ko khatam karke 0 kiya */
+    width: 100%;
+    max-width: 350px;         /* Box ki width control karne ke liye */
+
+    margin-top: -280px !important; /* Is number ko kam ya ziada karke vertical height adjust karein */
+    position: relative;
+    z-index: 5;
+}
+
+/* Certificates Badges / Images Container */
+body .col-certs .certs-header {
+    display: flex;
+    gap: 15px;
+    margin-top: 0 !important; /* Negatives completely removed */
+    margin-bottom: 12px;
+}
+
+body .col-certs .cert-badge {
+    max-width: 90px;
+    height: auto;
+}
+
+body .col-certs h3 {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    margin: 0 0 6px 0;
+}
+
+body .col-certs h3 span {
+    color: #8b0000; /* CREDENTIALS ko red karne ke liye */
+}
+
+body .col-certs p {
+    font-size: 14px;
+    line-height: 1.3;
+    text-align: left;
+    margin: 0 0 10px 0;
+}
+
+body .col-certs .red-btn-small,
+body .col-certs a,
+body .col-certs button {
+    align-self: flex-start;
+    margin-top: 5px;
+}
+  /* --- Content & Sidebars --- */
+/* --- Mid Section Layout --- */
+.mid-section {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important; /* Items ko next row me wrap hone dega */
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+    gap: 20px 0 !important; /* Vertical spacing rows ke beech */
+}
+
+/* Row 1: Left (DUI) & Right (BLOG) */
+/* Row 2: Left (RESULTS) & Right (CERTS) */
+.col-dui,
+.col-center,
+.col-results,
+.col-certs {
+    flex: 0 0 48% !important; /* Har box 48% width lega taake 2 boxes aik line me aain */
+    max-width: 48% !important;
+    width: 48% !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Images Auto Scale inside boxes */
+.col-dui img,
+.col-center img,
+.col-results img,
+.col-certs img {
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+.main-content {
+    display: flex !important;
+    flex-direction: column !important;
 }
 
 .left-sidebar,
 .center-article,
-.right-sidebar{
-    width:100%;
+.right-sidebar {
+    width: 100% !important;
+    flex: 100% !important;
+}
+
+.right-sidebar {
+    margin-top: 20px !important;
+}
+/* Horizontal Shadow Line Spacing Control */
+.shadow-line, 
+hr, 
+.divider {
+    margin-top: 20px !important;    /* Line ko UPER se kitna gap dena hai */
+    margin-bottom: 20px !important; /* Line ko NECHE se kitna gap dena hai */
+}
+/* ==========================================
+   LEFT SIDEBAR (EXACT 2-COLUMN GRID FIX)
+   ========================================== */
+
+/* Main Sidebar Container ko Grid me Convert karein */
+body .main-content .left-sidebar {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important; /* Left & Right (50% - 50% Columns) */
+    gap: 20px !important;                     /* Dono columns ke darmiyan space */
+    width: 100% !important;
+    max-width: 650px !important;              /* Overall section ki width */
+    align-items: start !important;
+}
+
+/* ---------------- LEFT SIDE ---------------- */
+
+/* 1. PRACTICE AREAS Heading (Top-Left) */
+body .main-content .left-sidebar > h3:first-of-type {
+    grid-column: 1 / 2 !important;
+    grid-row: 1 / 2 !important;
+    text-align: center !important;
+    margin: 0 0 10px 0 !important;
+}
+
+/* 2. Practice Buttons List (Bottom-Left) */
+body .main-content .left-sidebar .practice-list {
+    grid-column: 1 / 2 !important;
+    grid-row: 2 / 3 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+}
+
+/* ---------------- RIGHT SIDE ---------------- */
+
+/* 3. LEARN MORE ABOUT Heading (Top-Right) */
+body .main-content .left-sidebar h3.learn-more-about-title {
+    grid-column: 2 / 3 !important;
+    grid-row: 1 / 2 !important;
+    text-align: center !important;
+    margin: 0 0 10px 0 !important;
+}
+
+/* 4. Menu Box Placeholder (Bottom-Right) */
+body .main-content .left-sidebar .menu-area-placeholder {
+    grid-column: 2 / 3 !important;
+    grid-row: 2 / 3 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    min-height: 220px !important; /* Right box ki Height yahan se control karein */
+    box-sizing: border-box !important;
+    background-color: #f2f2f2;
+    border: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+/* ==========================================
+   BUTTONS TEXT & FIXES (VISUAL CLEANUP)
+   ========================================== */
+
+/* 1. Practice Areas Links (Buttons Fix) */
+body .left-sidebar .practice-list li a {
+    /* Height aur Alignment Fix */
+    height: auto !important;
+    min-height: 48px !important;       /* Height adjust karne ke liye */
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;     /* Text ko vertically center align karega */
+    
+    /* Text Cut Hone se Bachane ke Liye */
+    line-height: 1.2 !important;        /* Text line spacing fix */
+    overflow: visible !important;       /* Text ko katne se rokega */
+    padding: 8px 12px !important;
+    box-sizing: border-box !important;
+    
+    /* Styling */
+    color: #ffffff !important;
+    font-size: 13px !important;
+    font-weight: bold !important;
+    text-transform: uppercase;
+}
+
+/* 2. List Items Spacing Fix */
+body .left-sidebar .practice-list li {
+    margin-bottom: 8px !important;      /* Buttons ke beech space */
+    list-style: none !important;
+    height: auto !important;
+}
+
+/* 3. Learn More Small Arrow Text inside Button */
+body .left-sidebar .practice-list li a span,
+body .left-sidebar .learn-arrow {
+    display: block !important;
+    font-size: 10px !important;
+    margin-top: 3px !important;
+    align-self: flex-end !important;    /* Arrow ko right side par rakhega */
+}
+/* ==========================================
+   FINAL OVERRIDE FIX (NO MORE CUTTING TEXT)
+   ========================================== */
+
+/* Buttons list wrapper */
+body .left-sidebar .practice-list {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 15px !important;              /* Buttons ke darmiyan behtar gap */
+    height: auto !important;
+    overflow: visible !important;
+}
+
+/* Single Button Element (li) */
+body .left-sidebar .practice-list li {
+    height: auto !important;
+    min-height: 55px !important;        /* Button ki height barha di taake text na kate */
+    max-height: none !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Button Link Tag (a) */
+body .left-sidebar .practice-list li a {
+    display: block !important;
+    height: 100% !important;
+    min-height: 55px !important;
+    padding: 12px 10px !important;     /* Text ke upar/niche space */
+    
+    /* Text formatting fix */
+    line-height: 1.3 !important;        /* Text lines ka gap fix */
+    font-size: 13px !important;
+    font-weight: bold !important;
+    color: #ffffff !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
+    
+    /* Overflow overrides */
+    overflow: visible !important;
+    white-space: normal !important;     /* Auto line wrap agar text lamba ho */
+    box-sizing: border-box !important;
+}
+
+/* ==========================================
+   2-COLUMN TOP (LEFT & RIGHT) + CENTER BOTTOM
+   ========================================== */
+
+/* Main Container jisme ye teeno sections hain */
+.right-sidebar, 
+.testimonials-section-container {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important; /* Top Row ko 2 barabar columns me divide karega */
+    gap: 30px 20px !important;                 /* Vertical aur Horizontal gap */
+    width: 100% !important;
+    max-width: 850px !important;               /* Width barha di taake dono side-by-side fit aayein */
+    margin: 0 auto !important;
+}
+
+/* 1st Block: CLIENT TESTIMONIALS (Top Left) */
+.right-sidebar > div:nth-of-type(1),
+.right-sidebar .section-block:nth-of-type(1) {
+    grid-column: 1 / 2 !important;
+    grid-row: 1 / 2 !important;
+}
+
+/* 2nd Block: DOWNLOAD FREE REPORTS (Top Right) */
+.right-sidebar > div:nth-of-type(2),
+.right-sidebar .section-block:nth-of-type(2) {
+    grid-column: 2 / 3 !important;
+    grid-row: 1 / 2 !important;
+}
+
+/* 3rd Block: CONTACT OUR OFFICES (Bottom Center) */
+.right-sidebar > div:nth-of-type(3),
+.right-sidebar .section-block:nth-of-type(3) {
+    grid-column: 1 / 3 !important;             /* Dono columns ki jagah lega center ke liye */
+    grid-row: 2 / 3 !important;             /* 2nd row me neche aayega */
+    max-width: 420px !important;              /* Center block ki width */
+    justify-self: center !important;          /* Perfect Center placement */
+}
+
+/* Un-wanted Divider Lines (<hr>) ko hide karein */
+.right-sidebar hr,
+.right-sidebar .divider {
+    display: none !important;
+}
+
+/* Inner Block Internal Layout (Heading, Text, Button Vertical Stack) */
+.right-sidebar .section-block,
+.right-sidebar > div {
+    display: flex !important;
+    flex-direction: column !important;        /* Har block me content upar se neche aayega */
+    align-items: center !important;           /* Center alignment */
+    text-align: center !important;
+    background: transparent !important;
+}
+
+/* Text formatting fix (No overlapping/overlapping text) */
+.right-sidebar p,
+.right-sidebar .sub-text {
+    width: 100% !important;
+    max-width: 260px !important;
+    font-size: 14px !important;
+    line-height: 1.3 !important;
+    margin: 8px 0 12px 0 !important;
+    color: #444444 !important;
+}
+
+/* Red Button Styling */
+.right-sidebar .red-btn,
+.right-sidebar a.button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 220px !important;
+    height: 38px !important;
+    background: linear-gradient(to bottom, #a00000, #660000) !important;
+    color: #ffffff !important;
+    font-weight: bold !important;
+    font-size: 12px !important;
+    text-decoration: none !important;
+    border-radius: 4px !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3) !important;
 }
 
 }
-/* ========================= */
-/* Mobile */
-/* ========================= */
+
+@media (min-width:1057px) and (max-width:1075px) {
+
+      /* --- Header Section --- */
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .header-right {
+        text-align: center;
+    }
+
+    /* --- Navigation Menu Fix --- */
+    .main-nav ul, 
+    .nav-menu ul, 
+    ul.nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        list-style: none;
+        margin: 0;
+        padding: 5px 0;
+        width: 100%;
+        gap: 10px 15px; /* Links ke beech proper gap */
+    }
+
+    .main-nav a, 
+    .nav-menu a, 
+    ul.nav li a {
+        display: inline-block;
+        font-size: 24px !important; /* Font size chota kiya taake mix na ho */
+        font-weight: 600;
+        padding: 6px 10px !important;
+        color: #ffffff;
+        text-decoration: none;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    /* --- Hero Section --- */
+    /* --- Hero Section (Side-by-Side Layout) --- */
+.hero-section {
+    display: flex !important;
+    flex-direction: row !important; /* Stack hone ke bajaye side-by-side layega */
+    width: 100% !important;
+    gap: 15px !important;
+    align-items: stretch !important; /* Dono boxes ki height same rakhega */
+}
+
+.hero-left,
+.hero-right {
+    width: 50% !important; /* Half-half width split */
+    max-width: 50% !important;
+    box-sizing: border-box !important;
+}
+
+.hero-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Image ko box me stretch kiye bina fit rakhega */
+}
+
+.hero-right {
+    padding: 15px !important;
+    min-height: auto;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+}
+
+.hero-right h3 {
+    font-size: 18px !important;
+    line-height: 1.2 !important;
+    margin-bottom: 6px !important;
+    text-align: center !important;
+}
+
+.hero-right p {
+    font-size: 11px !important;
+    margin-bottom: 10px !important;
+    text-align: center !important;
+}
+
+/* --- Form Fields Fix for Side-by-Side --- */
+.case-form .form-row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    margin-bottom: 6px !important;
+    width: 100% !important;
+}
+
+.case-form .form-row label {
+    width: 55px !important;
+    min-width: 55px !important;
+    font-size: 11px !important;
+    font-weight: bold !important;
+}
+
+.case-form .form-row input {
+    width: 100% !important;
+    height: 26px !important;
+    font-size: 11px !important;
+    padding: 2px 6px !important;
+    box-sizing: border-box !important;
+}
+
+.case-form textarea {
+    width: 100% !important;
+    height: 55px !important;
+    font-size: 11px !important;
+    padding: 6px !important;
+    box-sizing: border-box !important;
+    margin-top: 4px !important;
+}
+
+.case-form .red-btn,
+.case-form button,
+.case-form input[type="submit"] {
+    width: 100% !important;
+    padding: 8px !important;
+    font-size: 13px !important;
+    margin-top: 8px !important;
+}
+/* ==========================================
+   MID SECTION MAIN CONTAINER (GRID)
+   ========================================== */
+body .mid-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: start;
+}
+
+/* ==========================================
+   1. CHARGED WITH DUI (Top-Left Block)
+   ========================================== */
+body .col-dui {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+}
+
+body .col-dui h3 {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: left !important;
+    margin: 0 0 4px 0;
+}
+
+body .col-dui h4 {
+    font-size: 20px;
+    color: #8b0000;
+    text-align: left !important;
+    margin: 0 0 8px 0;
+}
+
+/* Paragraph Text Controls */
+body .col-dui .col-content p {
+    font-size: 20px;
+    line-height: 1.3;
+    text-align: left !important;
+    margin: 0 0 6px 0; /* Image ke paas laane ke liye gap kam kiya */
+    padding: 0;
+}
+
+/* Clipboard Image Control */
+body .col-dui img.mid-icon {
+    display: block;
+    width: 15% !important;
+    max-width: 100px; /* Resize icon size */
+    height: auto;
+    margin-top: 4px;   /* Text se thora gap */
+    margin-bottom: 12px; /* Button se gap */
+    align-self: flex-start;
+}
+
+body .col-dui .red-btn-small {
+    align-self: flex-start;
+}
+
+/* ==========================================
+   1. CHARGED WITH DUI (Top-Left Block)
+   ========================================== */
+body .col-dui {
+ display: flex;
+ flex-direction: column;
+align-items: flex-start;
+ padding: 10px;
+}
+
+body .col-dui h3 {
+ font-size: 24px;
+ font-weight: bold;
+ text-align: left !important;
+ margin: 0 0 1px 0;
+}
+
+body .col-dui h4 {
+     font-size: 20px;
+ color: #8b0000;
+ text-align: left !important;
+ margin: 0 0 4px 0;
+}
+
+/* Paragraph Text Controls */
+body .col-dui .col-content p {
+     font-size: 20px;
+line-height: 1;
+text-align: left !important;
+margin: 0 0 -20px 0; /* Image ke paas laane ke liye gap kam kiya */
+ padding: 0;
+}
+
+/* Clipboard Image Control */
+body .col-dui img.mid-icon {
+ display: block;
+width: 20%;
+max-width: 100px; /* Resize icon size */
+height: auto;
+ margin-top: 4px; /* Text se thora gap */
+margin-bottom: 12px; /* Button se gap */
+ align-self: flex-start;
+}
+
+body .col-dui .red-btn-small {
+ align-self: flex-start;
+}
+
+
+/* ==========================================
+   2 & 3. BLOG AND CASE RESULTS (Nested Rows)
+   ========================================== */
+body .col-center {
+ display: flex;
+ flex-direction: column;
+gap: 20px;
+ padding: 10px;
+ height: 100%;
+}
+
+/* Sub-row (Jisme text, image, aur button hain) */
+body .col-center .sub-row {
+ display: flex;
+ flex-direction: column; /* Sab kuch vertical line me lane ke liye */
+ align-items: center; /* Center align ke liye */
+ text-align: center;
+}
+
+body .col-center .sub-row-text {
+ text-align: center;
+ margin-bottom: 15px;
+}
+
+body .col-center h3 {
+     font-size: 26px;
+ margin: 0 0 10px 0;
+}
+
+body .col-center p {
+ font-size: 20px;
+ margin: 0 0 8px 0;
+}
+
+/* Picture ko 1st priority aur button se pehle lane ke liye order */
+body .col-center img.mid-icon {
+ order: 1; 
+ max-width: 140px; /* Is value ko height adjust karne ke liye badha/ghata sakte hain */
+  height: auto;
+ margin-bottom: 15px;
+}
+
+/* Button (CLICK HERE) ko image ke neeche bhejane ke liye */
+body .col-center a, 
+body .col-center button,
+body .col-center .btn {
+order: 2; /* Image (order 1) ke neeche aayega */
+margin-top: 5px;
+}
+
+/* ==========================================
+   CERTIFICATES & CREDENTIALS (Sahi Position & Height Control)
+   ========================================== */
+body .col-certs {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+    margin-top: 0 !important; /* -600px ko khatam karke 0 kiya */
+    width: 100%;
+    max-width: 350px;         /* Box ki width control karne ke liye */
+
+    margin-top: -280px !important; /* Is number ko kam ya ziada karke vertical height adjust karein */
+    position: relative;
+    z-index: 5;
+}
+
+/* Certificates Badges / Images Container */
+body .col-certs .certs-header {
+    display: flex;
+    gap: 15px;
+    margin-top: 0 !important; /* Negatives completely removed */
+    margin-bottom: 12px;
+}
+
+body .col-certs .cert-badge {
+    max-width: 90px;
+    height: auto;
+}
+
+body .col-certs h3 {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    margin: 0 0 6px 0;
+}
+
+body .col-certs h3 span {
+    color: #8b0000; /* CREDENTIALS ko red karne ke liye */
+}
+
+body .col-certs p {
+    font-size: 14px;
+    line-height: 1.3;
+    text-align: left;
+    margin: 0 0 10px 0;
+}
+
+body .col-certs .red-btn-small,
+body .col-certs a,
+body .col-certs button {
+    align-self: flex-start;
+    margin-top: 5px;
+}
+  /* --- Content & Sidebars --- */
+/* --- Mid Section Layout --- */
+.mid-section {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important; /* Items ko next row me wrap hone dega */
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+    gap: 20px 0 !important; /* Vertical spacing rows ke beech */
+}
+
+/* Row 1: Left (DUI) & Right (BLOG) */
+/* Row 2: Left (RESULTS) & Right (CERTS) */
+.col-dui,
+.col-center,
+.col-results,
+.col-certs {
+    flex: 0 0 48% !important; /* Har box 48% width lega taake 2 boxes aik line me aain */
+    max-width: 48% !important;
+    width: 48% !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Images Auto Scale inside boxes */
+.col-dui img,
+.col-center img,
+.col-results img,
+.col-certs img {
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+.main-content {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.left-sidebar,
+.center-article,
+.right-sidebar {
+    width: 100% !important;
+    flex: 100% !important;
+}
+
+.right-sidebar {
+    margin-top: 20px !important;
+}
+/* Horizontal Shadow Line Spacing Control */
+.shadow-line, 
+hr, 
+.divider {
+    margin-top: 20px !important;    /* Line ko UPER se kitna gap dena hai */
+    margin-bottom: 20px !important; /* Line ko NECHE se kitna gap dena hai */
+}
+/* ==========================================
+   LEFT SIDEBAR (EXACT 2-COLUMN GRID FIX)
+   ========================================== */
+
+/* Main Sidebar Container ko Grid me Convert karein */
+body .main-content .left-sidebar {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important; /* Left & Right (50% - 50% Columns) */
+    gap: 20px !important;                     /* Dono columns ke darmiyan space */
+    width: 100% !important;
+    max-width: 650px !important;              /* Overall section ki width */
+    align-items: start !important;
+}
+
+/* ---------------- LEFT SIDE ---------------- */
+
+/* 1. PRACTICE AREAS Heading (Top-Left) */
+body .main-content .left-sidebar > h3:first-of-type {
+    grid-column: 1 / 2 !important;
+    grid-row: 1 / 2 !important;
+    text-align: center !important;
+    margin: 0 0 10px 0 !important;
+}
+
+/* 2. Practice Buttons List (Bottom-Left) */
+body .main-content .left-sidebar .practice-list {
+    grid-column: 1 / 2 !important;
+    grid-row: 2 / 3 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+}
+
+/* ---------------- RIGHT SIDE ---------------- */
+
+/* 3. LEARN MORE ABOUT Heading (Top-Right) */
+body .main-content .left-sidebar h3.learn-more-about-title {
+    grid-column: 2 / 3 !important;
+    grid-row: 1 / 2 !important;
+    text-align: center !important;
+    margin: 0 0 10px 0 !important;
+}
+
+/* 4. Menu Box Placeholder (Bottom-Right) */
+body .main-content .left-sidebar .menu-area-placeholder {
+    grid-column: 2 / 3 !important;
+    grid-row: 2 / 3 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    min-height: 220px !important; /* Right box ki Height yahan se control karein */
+    box-sizing: border-box !important;
+    background-color: #f2f2f2;
+    border: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+/* ==========================================
+   BUTTONS TEXT & FIXES (VISUAL CLEANUP)
+   ========================================== */
+
+/* 1. Practice Areas Links (Buttons Fix) */
+body .left-sidebar .practice-list li a {
+    /* Height aur Alignment Fix */
+    height: auto !important;
+    min-height: 48px !important;       /* Height adjust karne ke liye */
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;     /* Text ko vertically center align karega */
+    
+    /* Text Cut Hone se Bachane ke Liye */
+    line-height: 1.2 !important;        /* Text line spacing fix */
+    overflow: visible !important;       /* Text ko katne se rokega */
+    padding: 8px 12px !important;
+    box-sizing: border-box !important;
+    
+    /* Styling */
+    color: #ffffff !important;
+    font-size: 13px !important;
+    font-weight: bold !important;
+    text-transform: uppercase;
+}
+
+/* 2. List Items Spacing Fix */
+body .left-sidebar .practice-list li {
+    margin-bottom: 8px !important;      /* Buttons ke beech space */
+    list-style: none !important;
+    height: auto !important;
+}
+
+/* 3. Learn More Small Arrow Text inside Button */
+body .left-sidebar .practice-list li a span,
+body .left-sidebar .learn-arrow {
+    display: block !important;
+    font-size: 10px !important;
+    margin-top: 3px !important;
+    align-self: flex-end !important;    /* Arrow ko right side par rakhega */
+}
+/* ==========================================
+   FINAL OVERRIDE FIX (NO MORE CUTTING TEXT)
+   ========================================== */
+
+/* Buttons list wrapper */
+body .left-sidebar .practice-list {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 15px !important;              /* Buttons ke darmiyan behtar gap */
+    height: auto !important;
+    overflow: visible !important;
+}
+
+/* Single Button Element (li) */
+body .left-sidebar .practice-list li {
+    height: auto !important;
+    min-height: 55px !important;        /* Button ki height barha di taake text na kate */
+    max-height: none !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Button Link Tag (a) */
+body .left-sidebar .practice-list li a {
+    display: block !important;
+    height: 100% !important;
+    min-height: 55px !important;
+    padding: 12px 10px !important;     /* Text ke upar/niche space */
+    
+    /* Text formatting fix */
+    line-height: 1.3 !important;        /* Text lines ka gap fix */
+    font-size: 13px !important;
+    font-weight: bold !important;
+    color: #ffffff !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
+    
+    /* Overflow overrides */
+    overflow: visible !important;
+    white-space: normal !important;     /* Auto line wrap agar text lamba ho */
+    box-sizing: border-box !important;
+}
+
+/* ==========================================
+   2-COLUMN TOP (LEFT & RIGHT) + CENTER BOTTOM
+   ========================================== */
+
+/* Main Container jisme ye teeno sections hain */
+.right-sidebar, 
+.testimonials-section-container {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important; /* Top Row ko 2 barabar columns me divide karega */
+    gap: 30px 20px !important;                 /* Vertical aur Horizontal gap */
+    width: 100% !important;
+    max-width: 850px !important;               /* Width barha di taake dono side-by-side fit aayein */
+    margin: 0 auto !important;
+}
+
+/* 1st Block: CLIENT TESTIMONIALS (Top Left) */
+.right-sidebar > div:nth-of-type(1),
+.right-sidebar .section-block:nth-of-type(1) {
+    grid-column: 1 / 2 !important;
+    grid-row: 1 / 2 !important;
+}
+
+/* 2nd Block: DOWNLOAD FREE REPORTS (Top Right) */
+.right-sidebar > div:nth-of-type(2),
+.right-sidebar .section-block:nth-of-type(2) {
+    grid-column: 2 / 3 !important;
+    grid-row: 1 / 2 !important;
+}
+
+/* 3rd Block: CONTACT OUR OFFICES (Bottom Center) */
+.right-sidebar > div:nth-of-type(3),
+.right-sidebar .section-block:nth-of-type(3) {
+    grid-column: 1 / 3 !important;             /* Dono columns ki jagah lega center ke liye */
+    grid-row: 2 / 3 !important;             /* 2nd row me neche aayega */
+    max-width: 420px !important;              /* Center block ki width */
+    justify-self: center !important;          /* Perfect Center placement */
+}
+
+/* Un-wanted Divider Lines (<hr>) ko hide karein */
+.right-sidebar hr,
+.right-sidebar .divider {
+    display: none !important;
+}
+
+/* Inner Block Internal Layout (Heading, Text, Button Vertical Stack) */
+.right-sidebar .section-block,
+.right-sidebar > div {
+    display: flex !important;
+    flex-direction: column !important;        /* Har block me content upar se neche aayega */
+    align-items: center !important;           /* Center alignment */
+    text-align: center !important;
+    background: transparent !important;
+}
+
+/* Text formatting fix (No overlapping/overlapping text) */
+.right-sidebar p,
+.right-sidebar .sub-text {
+    width: 100% !important;
+    max-width: 260px !important;
+    font-size: 14px !important;
+    line-height: 1.3 !important;
+    margin: 8px 0 12px 0 !important;
+    color: #444444 !important;
+}
+
+/* Red Button Styling */
+.right-sidebar .red-btn,
+.right-sidebar a.button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 220px !important;
+    height: 38px !important;
+    background: linear-gradient(to bottom, #a00000, #660000) !important;
+    color: #ffffff !important;
+    font-weight: bold !important;
+    font-size: 12px !important;
+    text-decoration: none !important;
+    border-radius: 4px !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3) !important;
+}
+
+}
+
+
+@media (min-width:1024px) and (max-width:1056px) {
+
+
+
+    /* --- Header Section --- */
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .header-right {
+        text-align: center;
+    }
+
+    /* --- Navigation Menu Fix --- */
+    .main-nav ul, 
+    .nav-menu ul, 
+    ul.nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        list-style: none;
+        margin: 0;
+        padding: 5px 0;
+        width: 100%;
+        gap: 10px 15px; /* Links ke beech proper gap */
+    }
+
+    .main-nav a, 
+    .nav-menu a, 
+    ul.nav li a {
+        display: inline-block;
+        font-size: 24px !important; /* Font size chota kiya taake mix na ho */
+        font-weight: 600;
+        padding: 6px 10px !important;
+        color: #ffffff;
+        text-decoration: none;
+        white-space: nowrap;
+        text-align: center;
+    }
+
+    /* --- Hero Section --- */
+    /* --- Hero Section (Side-by-Side Layout) --- */
+.hero-section {
+    display: flex !important;
+    flex-direction: row !important; /* Stack hone ke bajaye side-by-side layega */
+    width: 100% !important;
+    gap: 15px !important;
+    align-items: stretch !important; /* Dono boxes ki height same rakhega */
+}
+
+.hero-left,
+.hero-right {
+    width: 50% !important; /* Half-half width split */
+    max-width: 50% !important;
+    box-sizing: border-box !important;
+}
+
+.hero-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Image ko box me stretch kiye bina fit rakhega */
+}
+
+.hero-right {
+    padding: 15px !important;
+    min-height: auto;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+}
+
+.hero-right h3 {
+    font-size: 18px !important;
+    line-height: 1.2 !important;
+    margin-bottom: 6px !important;
+    text-align: center !important;
+}
+
+.hero-right p {
+    font-size: 11px !important;
+    margin-bottom: 10px !important;
+    text-align: center !important;
+}
+
+/* --- Form Fields Fix for Side-by-Side --- */
+.case-form .form-row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    margin-bottom: 6px !important;
+    width: 100% !important;
+}
+
+.case-form .form-row label {
+    width: 55px !important;
+    min-width: 55px !important;
+    font-size: 11px !important;
+    font-weight: bold !important;
+}
+
+.case-form .form-row input {
+    width: 100% !important;
+    height: 26px !important;
+    font-size: 11px !important;
+    padding: 2px 6px !important;
+    box-sizing: border-box !important;
+}
+
+.case-form textarea {
+    width: 100% !important;
+    height: 55px !important;
+    font-size: 11px !important;
+    padding: 6px !important;
+    box-sizing: border-box !important;
+    margin-top: 4px !important;
+}
+
+.case-form .red-btn,
+.case-form button,
+.case-form input[type="submit"] {
+    width: 100% !important;
+    padding: 8px !important;
+    font-size: 13px !important;
+    margin-top: 8px !important;
+}
+/* ==========================================
+   MID SECTION MAIN CONTAINER (GRID)
+   ========================================== */
+body .mid-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: start;
+}
+
+/* ==========================================
+   1. CHARGED WITH DUI (Top-Left Block)
+   ========================================== */
+body .col-dui {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+}
+
+body .col-dui h3 {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: left !important;
+    margin: 0 0 4px 0;
+}
+
+body .col-dui h4 {
+    font-size: 20px;
+    color: #8b0000;
+    text-align: left !important;
+    margin: 0 0 8px 0;
+}
+
+/* Paragraph Text Controls */
+body .col-dui .col-content p {
+    font-size: 20px;
+    line-height: 1.3;
+    text-align: left !important;
+    margin: 0 0 6px 0; /* Image ke paas laane ke liye gap kam kiya */
+    padding: 0;
+}
+
+/* Clipboard Image Control */
+body .col-dui img.mid-icon {
+    display: block;
+    width: 15% !important;
+    max-width: 100px; /* Resize icon size */
+    height: auto;
+    margin-top: 4px;   /* Text se thora gap */
+    margin-bottom: 12px; /* Button se gap */
+    align-self: flex-start;
+}
+
+body .col-dui .red-btn-small {
+    align-self: flex-start;
+}
+
+/* ==========================================
+   1. CHARGED WITH DUI (Top-Left Block)
+   ========================================== */
+body .col-dui {
+ display: flex;
+ flex-direction: column;
+align-items: flex-start;
+ padding: 10px;
+}
+
+body .col-dui h3 {
+ font-size: 24px;
+ font-weight: bold;
+ text-align: left !important;
+ margin: 0 0 1px 0;
+}
+
+body .col-dui h4 {
+     font-size: 20px;
+ color: #8b0000;
+ text-align: left !important;
+ margin: 0 0 4px 0;
+}
+
+/* Paragraph Text Controls */
+body .col-dui .col-content p {
+     font-size: 20px;
+line-height: 1;
+text-align: left !important;
+margin: 0 0 -20px 0; /* Image ke paas laane ke liye gap kam kiya */
+ padding: 0;
+}
+
+/* Clipboard Image Control */
+body .col-dui img.mid-icon {
+ display: block;
+width: 20%;
+max-width: 100px; /* Resize icon size */
+height: auto;
+ margin-top: 4px; /* Text se thora gap */
+margin-bottom: 12px; /* Button se gap */
+ align-self: flex-start;
+}
+
+body .col-dui .red-btn-small {
+ align-self: flex-start;
+}
+
+
+/* ==========================================
+   2 & 3. BLOG AND CASE RESULTS (Nested Rows)
+   ========================================== */
+body .col-center {
+ display: flex;
+ flex-direction: column;
+gap: 20px;
+ padding: 10px;
+ height: 100%;
+}
+
+/* Sub-row (Jisme text, image, aur button hain) */
+body .col-center .sub-row {
+ display: flex;
+ flex-direction: column; /* Sab kuch vertical line me lane ke liye */
+ align-items: center; /* Center align ke liye */
+ text-align: center;
+}
+
+body .col-center .sub-row-text {
+ text-align: center;
+ margin-bottom: 15px;
+}
+
+body .col-center h3 {
+     font-size: 26px;
+ margin: 0 0 10px 0;
+}
+
+body .col-center p {
+ font-size: 20px;
+ margin: 0 0 8px 0;
+}
+
+/* Picture ko 1st priority aur button se pehle lane ke liye order */
+body .col-center img.mid-icon {
+ order: 1; 
+ max-width: 140px; /* Is value ko height adjust karne ke liye badha/ghata sakte hain */
+  height: auto;
+ margin-bottom: 15px;
+}
+
+/* Button (CLICK HERE) ko image ke neeche bhejane ke liye */
+body .col-center a, 
+body .col-center button,
+body .col-center .btn {
+order: 2; /* Image (order 1) ke neeche aayega */
+margin-top: 5px;
+}
+
+/* ==========================================
+   CERTIFICATES & CREDENTIALS (Sahi Position & Height Control)
+   ========================================== */
+body .col-certs {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px;
+    margin-top: 0 !important; /* -600px ko khatam karke 0 kiya */
+    width: 100%;
+    max-width: 350px;         /* Box ki width control karne ke liye */
+
+    margin-top: -280px !important; /* Is number ko kam ya ziada karke vertical height adjust karein */
+    position: relative;
+    z-index: 5;
+}
+
+/* Certificates Badges / Images Container */
+body .col-certs .certs-header {
+    display: flex;
+    gap: 15px;
+    margin-top: 0 !important; /* Negatives completely removed */
+    margin-bottom: 12px;
+}
+
+body .col-certs .cert-badge {
+    max-width: 90px;
+    height: auto;
+}
+
+body .col-certs h3 {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    margin: 0 0 6px 0;
+}
+
+body .col-certs h3 span {
+    color: #8b0000; /* CREDENTIALS ko red karne ke liye */
+}
+
+body .col-certs p {
+    font-size: 14px;
+    line-height: 1.3;
+    text-align: left;
+    margin: 0 0 10px 0;
+}
+
+body .col-certs .red-btn-small,
+body .col-certs a,
+body .col-certs button {
+    align-self: flex-start;
+    margin-top: 5px;
+}
+  /* --- Content & Sidebars --- */
+/* --- Mid Section Layout --- */
+.mid-section {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important; /* Items ko next row me wrap hone dega */
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    width: 100% !important;
+    gap: 20px 0 !important; /* Vertical spacing rows ke beech */
+}
+
+/* Row 1: Left (DUI) & Right (BLOG) */
+/* Row 2: Left (RESULTS) & Right (CERTS) */
+.col-dui,
+.col-center,
+.col-results,
+.col-certs {
+    flex: 0 0 48% !important; /* Har box 48% width lega taake 2 boxes aik line me aain */
+    max-width: 48% !important;
+    width: 48% !important;
+    box-sizing: border-box !important;
+    text-align: center !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Images Auto Scale inside boxes */
+.col-dui img,
+.col-center img,
+.col-results img,
+.col-certs img {
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+.main-content {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.left-sidebar,
+.center-article,
+.right-sidebar {
+    width: 100% !important;
+    flex: 100% !important;
+}
+
+.right-sidebar {
+    margin-top: 20px !important;
+}
+/* Horizontal Shadow Line Spacing Control */
+.shadow-line, 
+hr, 
+.divider {
+    margin-top: 20px !important;    /* Line ko UPER se kitna gap dena hai */
+    margin-bottom: 20px !important; /* Line ko NECHE se kitna gap dena hai */
+}
+/* ==========================================
+   LEFT SIDEBAR (EXACT 2-COLUMN GRID FIX)
+   ========================================== */
+
+/* Main Sidebar Container ko Grid me Convert karein */
+body .main-content .left-sidebar {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important; /* Left & Right (50% - 50% Columns) */
+    gap: 20px !important;                     /* Dono columns ke darmiyan space */
+    width: 100% !important;
+    max-width: 650px !important;              /* Overall section ki width */
+    align-items: start !important;
+}
+
+/* ---------------- LEFT SIDE ---------------- */
+
+/* 1. PRACTICE AREAS Heading (Top-Left) */
+body .main-content .left-sidebar > h3:first-of-type {
+    grid-column: 1 / 2 !important;
+    grid-row: 1 / 2 !important;
+    text-align: center !important;
+    margin: 0 0 10px 0 !important;
+}
+
+/* 2. Practice Buttons List (Bottom-Left) */
+body .main-content .left-sidebar .practice-list {
+    grid-column: 1 / 2 !important;
+    grid-row: 2 / 3 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+}
+
+/* ---------------- RIGHT SIDE ---------------- */
+
+/* 3. LEARN MORE ABOUT Heading (Top-Right) */
+body .main-content .left-sidebar h3.learn-more-about-title {
+    grid-column: 2 / 3 !important;
+    grid-row: 1 / 2 !important;
+    text-align: center !important;
+    margin: 0 0 10px 0 !important;
+}
+
+/* 4. Menu Box Placeholder (Bottom-Right) */
+body .main-content .left-sidebar .menu-area-placeholder {
+    grid-column: 2 / 3 !important;
+    grid-row: 2 / 3 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    min-height: 220px !important; /* Right box ki Height yahan se control karein */
+    box-sizing: border-box !important;
+    background-color: #f2f2f2;
+    border: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+/* ==========================================
+   BUTTONS TEXT & FIXES (VISUAL CLEANUP)
+   ========================================== */
+
+/* 1. Practice Areas Links (Buttons Fix) */
+body .left-sidebar .practice-list li a {
+    /* Height aur Alignment Fix */
+    height: auto !important;
+    min-height: 48px !important;       /* Height adjust karne ke liye */
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;     /* Text ko vertically center align karega */
+    
+    /* Text Cut Hone se Bachane ke Liye */
+    line-height: 1.2 !important;        /* Text line spacing fix */
+    overflow: visible !important;       /* Text ko katne se rokega */
+    padding: 8px 12px !important;
+    box-sizing: border-box !important;
+    
+    /* Styling */
+    color: #ffffff !important;
+    font-size: 13px !important;
+    font-weight: bold !important;
+    text-transform: uppercase;
+}
+
+/* 2. List Items Spacing Fix */
+body .left-sidebar .practice-list li {
+    margin-bottom: 8px !important;      /* Buttons ke beech space */
+    list-style: none !important;
+    height: auto !important;
+}
+
+/* 3. Learn More Small Arrow Text inside Button */
+body .left-sidebar .practice-list li a span,
+body .left-sidebar .learn-arrow {
+    display: block !important;
+    font-size: 10px !important;
+    margin-top: 3px !important;
+    align-self: flex-end !important;    /* Arrow ko right side par rakhega */
+}
+/* ==========================================
+   FINAL OVERRIDE FIX (NO MORE CUTTING TEXT)
+   ========================================== */
+
+/* Buttons list wrapper */
+body .left-sidebar .practice-list {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 15px !important;              /* Buttons ke darmiyan behtar gap */
+    height: auto !important;
+    overflow: visible !important;
+}
+
+/* Single Button Element (li) */
+body .left-sidebar .practice-list li {
+    height: auto !important;
+    min-height: 55px !important;        /* Button ki height barha di taake text na kate */
+    max-height: none !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Button Link Tag (a) */
+body .left-sidebar .practice-list li a {
+    display: block !important;
+    height: 100% !important;
+    min-height: 55px !important;
+    padding: 12px 10px !important;     /* Text ke upar/niche space */
+    
+    /* Text formatting fix */
+    line-height: 1.3 !important;        /* Text lines ka gap fix */
+    font-size: 13px !important;
+    font-weight: bold !important;
+    color: #ffffff !important;
+    text-align: center !important;
+    text-transform: uppercase !important;
+    
+    /* Overflow overrides */
+    overflow: visible !important;
+    white-space: normal !important;     /* Auto line wrap agar text lamba ho */
+    box-sizing: border-box !important;
+}
+
+/* ==========================================
+   2-COLUMN TOP (LEFT & RIGHT) + CENTER BOTTOM
+   ========================================== */
+
+/* Main Container jisme ye teeno sections hain */
+.right-sidebar, 
+.testimonials-section-container {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important; /* Top Row ko 2 barabar columns me divide karega */
+    gap: 30px 20px !important;                 /* Vertical aur Horizontal gap */
+    width: 100% !important;
+    max-width: 850px !important;               /* Width barha di taake dono side-by-side fit aayein */
+    margin: 0 auto !important;
+}
+
+/* 1st Block: CLIENT TESTIMONIALS (Top Left) */
+.right-sidebar > div:nth-of-type(1),
+.right-sidebar .section-block:nth-of-type(1) {
+    grid-column: 1 / 2 !important;
+    grid-row: 1 / 2 !important;
+}
+
+/* 2nd Block: DOWNLOAD FREE REPORTS (Top Right) */
+.right-sidebar > div:nth-of-type(2),
+.right-sidebar .section-block:nth-of-type(2) {
+    grid-column: 2 / 3 !important;
+    grid-row: 1 / 2 !important;
+}
+
+/* 3rd Block: CONTACT OUR OFFICES (Bottom Center) */
+.right-sidebar > div:nth-of-type(3),
+.right-sidebar .section-block:nth-of-type(3) {
+    grid-column: 1 / 3 !important;             /* Dono columns ki jagah lega center ke liye */
+    grid-row: 2 / 3 !important;             /* 2nd row me neche aayega */
+    max-width: 420px !important;              /* Center block ki width */
+    justify-self: center !important;          /* Perfect Center placement */
+}
+
+/* Un-wanted Divider Lines (<hr>) ko hide karein */
+.right-sidebar hr,
+.right-sidebar .divider {
+    display: none !important;
+}
+
+/* Inner Block Internal Layout (Heading, Text, Button Vertical Stack) */
+.right-sidebar .section-block,
+.right-sidebar > div {
+    display: flex !important;
+    flex-direction: column !important;        /* Har block me content upar se neche aayega */
+    align-items: center !important;           /* Center alignment */
+    text-align: center !important;
+    background: transparent !important;
+}
+
+/* Text formatting fix (No overlapping/overlapping text) */
+.right-sidebar p,
+.right-sidebar .sub-text {
+    width: 100% !important;
+    max-width: 260px !important;
+    font-size: 14px !important;
+    line-height: 1.3 !important;
+    margin: 8px 0 12px 0 !important;
+    color: #444444 !important;
+}
+
+/* Red Button Styling */
+.right-sidebar .red-btn,
+.right-sidebar a.button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 220px !important;
+    height: 38px !important;
+    background: linear-gradient(to bottom, #a00000, #660000) !important;
+    color: #ffffff !important;
+    font-weight: bold !important;
+    font-size: 12px !important;
+    text-decoration: none !important;
+    border-radius: 4px !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3) !important;
+}
+
+}
+/* =========================
+   1024px
+=========================*/
+
+@media (max-width:1024px){
+
+    .main-header{
+        flex-direction:column;
+        text-align:center;
+        gap:20px;
+    }
+
+    .header-right{
+        text-align:center;
+    }
+
+    .hero-section{
+        flex-direction:column;
+        width: 100% !important;
+    }
+
+    .hero-left,
+    .hero-right{
+        width:100% !important;
+    }
+
+    /* FORM CONTAINER TO MATCH 1ST IMAGE (Tall & Expanded Box) */
+    .hero-right {
+        padding: 25px 20px !important; /* Top/Bottom padding barha di taake container bada ho jaye */
+        min-height: 480px !important;   /* Image 1 jitni height dene ke liye */
+        box-sizing: border-box !important;
+        background-size: cover !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+    }
+
+    /* Headings & Text Larger Alignment */
+    .hero-right h3 {
+        font-size: 24px !important;
+        line-height: 1.3 !important;
+        margin-bottom: 8px !important;
+        text-align: center !important;
+    }
+
+    .hero-right p {
+        font-size: 13px !important;
+        margin-bottom: 15px !important;
+        text-align: center !important;
+    }
+
+    /* Form Fields Enlarged & Centered */
+    .case-form .form-row {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        margin-bottom: 10px !important; /* Spacing between rows */
+    }
+
+    .case-form .form-row label {
+        width: 75px !important;
+        min-width: 75px !important;
+        font-size: 13px !important;
+        font-weight: bold !important;
+    }
+
+    .case-form .form-row input {
+        width: 100% !important;
+        height: 32px !important; /* Input height barha di hai */
+        font-size: 13px !important;
+        padding: 4px 8px !important;
+    }
+
+    .case-form textarea {
+        width: 100% !important;
+        height: 80px !important; /* Textarea ko bada aur spacious kar diya hai */
+        font-size: 13px !important;
+        padding: 8px !important;
+        margin-top: 8px !important;
+    }
+
+    .case-form .red-btn,
+    .case-form button {
+        padding: 10px 20px !important;
+        font-size: 15px !important;
+        margin-top: 15px !important;
+        width: 100% !important;
+    }
+
+    /* Navigation List Container */
+    .main-nav ul, 
+    .nav-menu ul, 
+    ul.nav {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        list-style: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        gap: 8px !important;
+    }
+
+    .main-nav li, 
+    .nav-menu li, 
+    ul.nav li {
+        display: inline-block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .main-nav a, 
+    .nav-menu a, 
+    ul.nav li a {
+        display: block !important;
+        font-size: 22px !important;
+        font-weight: 700 !important;
+        padding: 12px 18px !important;
+        color: #ffffff !important;
+        text-decoration: none !important;
+        white-space: nowrap !important;
+        text-align: center !important;
+        box-sizing: border-box !important;
+    }
+
+    .main-nav a:hover,
+    .nav-menu a:hover {
+        background-color: rgba(255, 255, 255, 0.2) !important;
+    }
+    /* 2nd Form Box Ko 1st Banner Ke Exact Equal Aur Long Karne Ka Fix */
+.hero-right,
+.hero-right .form-container,
+.case-form {
+    width: 100% !important;
+    max-width: 100% !important; /* Fixed width limit khatam kar ke full wide karega */
+    box-sizing: border-box !important;
+    padding: 20px 25px !important; /* Vertical length aur side padding increase ki hai */
+}
+
+/* Form Inputs & Textarea Stretch Fix */
+.case-form .form-row {
+    width: 100% !important;
+    margin-bottom: 8px !important;
+}
+
+.case-form .form-row input {
+    width: 100% !important; /* Input field poori space cover kare gi */
+    height: 28px !important;
+    font-size: 12px !important;
+}
+
+.case-form textarea {
+    width: 100% !important;
+    height: 75px !important; /* Length lambi karne ke liye height barha di hai */
+    font-size: 12px !important;
+    box-sizing: border-box !important;
+    margin-top: 6px !important;
+}
+
+/* Red Submit Button Full Width Fix */
+.case-form .red-btn,
+.case-form button,
+.case-form input[type="submit"] {
+    width: 100% !important; /* Button ko 1st banner ke button ki tarah wide karega */
+    max-width: 100% !important;
+    padding: 8px 15px !important;
+    font-size: 14px !important;
+    margin-top: 12px !important;
+}
+    /* Mid Section & Main Content */
+    .mid-section{
+        flex-wrap:wrap;
+    }
+     
+    .col-dui,
+    .col-center{
+        flex:0 0 calc(50% - 10px);
+        border:none;
+        padding:0;
+    }
+
+    .col-certs{
+        flex:0 0 100%;
+        padding:0;
+    }
+
+    .main-content{
+        flex-direction:column;
+    }
+
+    .left-sidebar,
+    .center-article,
+    .right-sidebar{
+        width:100%;
+        flex:100%;
+    }
+
+    .right-sidebar{
+        margin-top:30px;
+    }
+
+}
+
+/* =========================
+   992px
+=========================*/
+
+@media (max-width:992px){
+
+.main-nav ul{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+}
+
+.main-nav a{
+
+    padding:14px 16px;
+
+    font-size:16px;
+
+}
+
+.phone-number{
+
+    font-size:42px;
+
+}
+
+.call-us{
+
+    font-size:24px;
+
+}
+
+.hero-right{
+
+    padding:20px;
+
+}
+
+.form-row{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+}
+
+.form-row label{
+
+    width:auto;
+
+    text-align:left;
+
+}
+
+.form-row input,
+
+.form-row textarea{
+
+    width:100%;
+
+}
+
+.confidential-stamp{
+
+    position:static;
+
+    transform:none;
+
+    margin:20px auto;
+
+}
+
+}
+
+/* =========================
+   768px
+=========================*/
 
 @media (max-width:768px){
 
-/* 1. Global Overflow Fix (Screen se bahir nikalne se rokta hai) */
-body, html {
-    overflow-x: hidden !important;
-    width: 100%OP;
-}
+.logo img{
 
-.container {
-    width: 95% !important;
-    margin: auto !important;
-    overflow: hidden !important; /* Forces elements like stamp to stay inside */
-    position: relative !important;
-}
+    width:220px;
 
-/* 2. Confidential Stamp Fix */
-/* Yeh code un sab elements ko target karega jinke naam/attributes me "confidential" ya "stamp" aata hai */
-[class*="confidential"], 
-[class*="stamp"], 
-[id*="confidential"], 
-[id*="stamp"],
-img[src*="confidential"] {
-    max-width: 80% !important;
-    right: 5px !important;
-    left: auto !important;
-    position: absolute !important;
-    transform: rotate(-15deg) scale(0.8) !important; /* Scale thoda chota kiya taake screen me fit aaye */
-    transform-origin: right center !important;
 }
-
-/* 3. Traffic Violations overlapping fix */
-/* Yeh CSS automatic search karegi har us button/box/link ko jiske content ya class me "traffic", "violation" ya "learn" aata hai */
-[class*="traffic"], 
-[class*="violation"], 
-[class*="learn"],
-[class*="box"],
-a[href*="traffic"], 
-a[href*="violation"] {
-    position: relative !important; /* Absolute position khatam */
-    display: block !important;
-    float: none !important;
-    clear: both !important;
-    width: 100% !important;
-    max-width: 320px !important; /* Adjust according to your box width */
-    margin: 20px auto !important; /* Center align aur niche wale text ko automatic push karega */
-    top: auto !important;
-    left: auto !important;
-    z-index: 10 !important;
-}
-
-/* Agar "Traffic Violations" ke piche paragraph ya heading text chup raha hai, to unko normal position me lane ke liye */
-.center-article, 
-.center-article *, 
-p, 
-h1, 
-h2, 
-h3 {
-    position: relative !important;
-    top: auto !important;
-    z-index: 1 !important;
-    clear: both !important;
-}
-
-/* --- Baqi codes built-in normal formatting ke liye --- */
 
 .nav-toggle{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    background:#8b0000;
-    color:#fff;
-    padding:14px;
-    cursor:pointer;
-    font-weight:bold;
+
+    display:block;
+
 }
 
 .main-nav ul{
-    display:none;
+
     flex-direction:column;
+
+}
+
+.main-nav li{
+
     width:100%;
+
 }
 
-.main-nav ul.show{
-    display:flex;
-}
+.main-nav a{
 
-.main-nav ul li{
-    width:100%;
-    border-top:1px solid rgba(255,255,255,.2);
-    border-left:none;
-}
+    border-bottom:1px solid rgba(255,255,255,.2);
 
-.main-nav ul li a{
-    display:block;
     text-align:center;
-    padding:15px;
+
 }
 
-/* Hero */
-.hero-section{
-    display:flex;
+.mid-section{
+
     flex-direction:column;
+
+}
+
+.col-dui,
+
+.col-center,
+
+.col-certs{
+
+    width:100%;
+
+}
+
+.col-content{
+
+    flex-direction:column;
+
     align-items:center;
-    gap:20px;
-    height:auto;
+
+    text-align:center;
+
+}
+
+.sub-row{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.main-content{
+
+    padding:25px;
+
+}
+
+}
+
+/* =========================
+   576px
+=========================*/
+
+@media (max-width:576px){
+
+.container{
+
+    border:none;
+
+}
+
+.hero-section{
+
+    padding:20px;
+
+}
+
+.phone-number{
+
+    font-size:34px;
+
+}
+
+.call-us{
+
+    font-size:20px;
+
+}
+
+.blue-text{
+
+    font-size:28px;
+
+}
+
+.form-header h3{
+
+    font-size:24px;
+
+}
+
+.mid-col h3{
+
+    font-size:24px;
+
+}
+
+.center-article h1{
+
+    font-size:26px;
+
+}
+
+.left-sidebar h3,
+
+.follow-us h4,
+
+.right-action-item h4{
+
+    font-size:22px;
+
+}
+
+.bottom-grey-footer ul{
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+}
+
+/* =========================
+   480px
+=========================*/
+
+@media (max-width:480px){
+
+.main-header{
+
+    padding:20px;
+
+}
+
+.logo img{
+
+    width:180px;
+
+}
+
+.hero-section{
+
+    padding:15px;
+
+}
+
+.red-btn{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+.red-btn-small{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+.social-icons{
+
+    flex-wrap:wrap;
+
+}
+
+}
+
+/* =========================
+   375px
+=========================*/
+
+@media (max-width:375px){
+
+.phone-number{
+
+    font-size:28px;
+
+}
+
+.call-us{
+
+    font-size:18px;
+
+}
+
+.center-article h1{
+
+    font-size:22px;
+
+}
+
+.form-header h3{
+
+    font-size:20px;
+
+}
+
+.mid-col h3{
+
+    font-size:20px;
+
+}
+
+.form-row input,
+
+.form-row textarea{
+
+    font-size:14px;
+
+}
+
+}
+
+/* =========================
+   320px
+=========================*/
+
+@media (max-width:320px){
+
+body{
+
+    font-size:14px;
+
+}
+
+.phone-number{
+
+    font-size:24px;
+
+}
+
+.logo img{
+
+    width:150px;
+
+}
+
+.main-nav a{
+
+    font-size:14px;
+
+    padding:12px;
+
+}
+
+.hero-section{
+
+    padding:10px;
+
+}
+
+.center-article p{
+
+    font-size:14px;
+
+    line-height:1.7;
+
+}
+
+}
+/* =========================
+   430px
+=========================*/
+
+@media (max-width:430px){
+
+.container{
+    border:none !important;
+}
+
+.hero-section{
+    padding:12px !important;
 }
 
 .hero-left,
 .hero-right{
-    width:100%;
-    max-width:100%;
-    margin:0;
-    padding:10px;
+    width:100% !important;
 }
 
-.hero-left img{
-    width:100%;
-    height:auto;
+.hero-banner{
+    width:100% !important;
+    height:auto !important;
 }
 
-/* Text */
+.case-form .form-row{
+    flex-direction:column !important;
+    align-items:flex-start !important;
+}
+
+.case-form .form-row label{
+    width:100% !important;
+    margin-bottom:5px !important;
+}
+
+.case-form .form-row input,
+.case-form .form-row textarea{
+    width:100% !important;
+    max-width:100% !important;
+}
+
+.red-btn,
+.red-btn-small{
+    width:100% !important;
+    justify-content:center !important;
+}
+
+.mid-section,
+.main-content{
+    padding:15px !important;
+}
+
+.practice-list{
+    max-width:100% !important;
+}
+
+.sidebar-badges img{
+    max-width:120px !important;
+}
+
+}
+/* =========================
+   390px
+=========================*/
+
+@media (max-width:390px){
+
+.logo img{
+    width:170px !important;
+}
+
 .phone-number{
-    font-size:30px;
-    line-height:1.3;
-    text-align:center;
-    margin:10px 0;
+    font-size:26px !important;
 }
 
 .call-us{
-    font-size:18px;
-    text-align:center;
-    margin-top:10px;
+    font-size:18px !important;
 }
 
-.hero-btn{
-    width:100%;
-    max-width:300px;
-    font-size:16px;
-}
-
-/* Form */
 .form-header h3{
-    font-size:22px;
-    margin:0;
-    text-align:center;
+    font-size:20px !important;
 }
 
-.form-intro{
-    text-align:center;
+.blue-text{
+    font-size:22px !important;
 }
 
-.case-form{
-    width:100%;
+.mid-col h3{
+    font-size:20px !important;
 }
 
-.form-row{
-    display:flex;
-    flex-direction:column;
+.center-article h1{
+    font-size:22px !important;
 }
 
-.form-row label{
-    width:100%;
-    text-align:left;
-    padding:0;
-    margin-bottom:5px;
+.center-article p{
+    font-size:14px !important;
+}
+
+}
+/* =========================
+   360px
+=========================*/
+
+@media (max-width:360px){
+
+.hero-section{
+    padding:10px !important;
+}
+
+.main-content{
+    padding:10px !important;
+}
+
+.mid-section{
+    padding:10px !important;
 }
 
 .form-row input,
 .form-row textarea{
-    width:100%;
+    font-size:13px !important;
 }
 
-/* Content */
-.center-article h1{
-    font-size:28px;
-    text-align:center;
+.red-btn{
+    font-size:14px !important;
 }
 
-.mid-col h3{
-    font-size:22px;
-    text-align:center;
+.red-btn-small{
+    font-size:12px !important;
+}
+ 
+.practice-list a{
+    padding:12px !important;
+    font-size:14px !important;
 }
 
-}
-/* ========================= */
-/* Small Mobile */
-/* ========================= */
-
-@media (max-width:480px){
-
-.container{
-    width:95%;
-}
-
-.logo img{
-    width:200px;
-    max-width:100%;
-}
-
-.phone-number{
-    font-size:30px;
-}
-
-.call-us{
-    font-size:18px;
-}
-
-.sub-phone{
-    font-size:16px;
-}
-
-.hero-btn{
-    width:100%;
-}
-
-.bottom-grey-footer ul{
-    flex-direction:column;
-    align-items:center;
-    gap:12px;
-}
-
-.social-icons{
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:10px;
-}
-
-img{
-    max-width:100%;
-    height:auto;
+.social-icons img{
+    width:30px !important;
 }
 
 }
