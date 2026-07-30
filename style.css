@@ -139,173 +139,223 @@ body {
     box-shadow:0 0 10px rgba(0,0,0,.25);
 }
 /* RIGHT HERO */
-
-/* Container Box */
-/* --- CONTAINER & HEADER --- */
 .hero-right {
     width: 100%;
     max-width: 580px; 
-    background: #e2e2e2 url("form_bg.jpg") no-repeat center;
-    background-size: cover;
+    background-image: url("form_bg.jpg") !important; 
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
     border: 1px solid #dcdcdc;
     box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-    padding: 25px;
+    
+    /* PADDING FIX: Top 20px, Right 20px, Bottom 20px, Left 0px */
+    padding: 20px 20px 20px 0px !important; 
+    
     font-family: Arial, sans-serif;
     box-sizing: border-box;
-    position: relative;
+    position: relative !important;
 }
-
-.form-header {
+/* Header Row */
+.form-header-row {
     display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-bottom: 15px;
+    align-items: flex-start;
+    gap: 23px !important;
+    margin-bottom: 10px;
 }
 
+.title-wrapper .form-title {
+    margin-top: 0 !important;
+    transform: translateY(-8px) !important; 
+    line-height: 1.1 !important;
+}
 .q-badge {
-    background: #990000;
-    color: #fff;
-    padding: 7px 15px;
-    font-size: 24px;
-    font-weight: 900;
-    margin-top: -64px;
-    margin-left: -25px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
+    background: #990000 !important;
+    color: #ffffff !important;
+    padding: 8px 14px !important;
+    font-size: 22px !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-weight: 900 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    white-space: nowrap !important;
+    display: inline-block !important;
+    line-height: 1 !important;
+    
+    /* SLIGHT LEFT & TOP ADJUSTMENT */
+    position: relative !important;
+    top: 0 !important;
+    margin-top: 15px !important;
+    transform: translate(-10px, 7px) !important; 
 }
-
-.form-header h3 {
+.form-title {
     margin: 0;
     padding: 0;
     color: #00070e; 
-    font-size: 28px;
-    margin-left: 30px;
-    margin-top: -20px;
-    line-height: 1.2;
+    font-size: 22px;
+    line-height: 1.15;
     font-weight: bold;
 }
-.form-header h3 .blue-text {
-    color: #0f3c6d; 
-    font-size: 40px;
-}
-/* --- INTRO --- */
-.form-intro {
-    font-size: 20.5px;
-    color: #333;
-    margin: 0 0 20px 0;
-    margin-left: 15px;
-    margin-top: -10px;
-    line-height: 1;
-}
 
+.form-title .blue-text {
+    color: #0f3c6d; 
+    font-size: 32px;
+}
+.form-intro-wrapper,
+.form-content {
+    padding-left: 20px !important; 
+}
+.form-intro {
+    font-size: 20px !important; 
+    color: #333;
+    line-height: 1.35;
+    margin: 0;
+}
 /* --- FORM LAYOUT & ALIGNMENTS --- */
 .case-form {
     display: flex;
     flex-direction: column;
-    gap: 4px;
-    position: relative; 
-    margin-top: -10px;
+    gap: 8px;
+    width: 100%;
 }
 
+/* Inputs + Stamp Split Layout */
+.fields-and-stamp-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    width: 100%;
+}
 
-.case-form .form-row {
+.inputs-col {
+    width: 62%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field-group {
     display: flex;
     align-items: center;
-    width: 55%; 
 }
 
-.form-row label {
-    width: 75px;
+.field-group label {
+    width: 70px;
     font-weight: bold;
     color: #333;
-    font-size: 15px;
+    font-size: 13px;
     text-align: right;
-    padding-right: 12px;
+    padding-right: 8px;
     box-sizing: border-box;
 }
 
-.form-row input {
+.input-box {
     flex: 1;
-    padding: 5px 10px;
+    padding: 4px 8px;
     border: 1px solid #aaa;
-    font-size: 14px;
+    font-size: 13px;
     background: #fff;
     outline: none;
     box-sizing: border-box;
+    height: 28px;
 }
 
-
-.case-form .form-row:nth-of-type(4) {
+/* CONFIDENTIAL STAMP FIX */
+.stamp-col {
+    width: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.stamp-img { 
     width: 100%;
-    display: block; 
-    margin-top: 10px;
-}
-
-.case-form .form-row textarea {
-    width: 95%;
-    height: 70px;
-    margin-left: 10px;
-    resize: none;
-    padding: 10px;
-    border: 1px solid #aaa;
-    font-size: 18px;
-    outline: none;
-    box-sizing: border-box;
-}
-.case-form .form-row textarea::placeholder {
-    color:rgb(97, 90, 90);       
-    font-size: 16px;  
-    font-weight: bold;
-}
-/* --- CONFIDENTIAL STAMP --- */
-.confidential-stamp { 
-    position: absolute;
-    right: 1px;          
-    top: 25px;   
-    left: 310px;          
-    width: 210px;         
+    max-width: 180px;
     height: auto;
-    transform: rotate(-347deg); 
+    transform: rotate(15deg) translateY(27px) !important; 
+    
     pointer-events: none; 
 }
-
-/* --- FOOTER ALIGNMENTS --- */
-.form-submit-row {
+/* TEXTAREA ALIGNMENT & WIDTH FIX */
+.textarea-container {
+    width: 100%;
+    margin-top: 4px;
+    
+    padding-left: 15px !important; 
+    
+    padding-right: 25px !important; 
+    
+    box-sizing: border-box !important;
+}
+.case-textarea {
+    width: 100%;
+    height: 65px;
+    resize: none;
+    padding: 6px 8px !important;
+    border: 1px solid #aaa;
+    
+    font-size: 13.5px !important; 
+    font-weight: normal !important;
+    color: #333333;
+    
+    outline: none;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* TEXTAREA PLACEHOLDER EXACT MATCH */
+.case-textarea::placeholder {
+    
+    color: #6a6a6a !important;   
+    font-size: 22px !important;   
+    font-weight: normal !important;
+    opacity: 1 !important;
+    
+    letter-spacing: 0.1px !important; 
+}
+/* FOOTER ROW ALIGNMENT FIX */
+.form-footer-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 97%;
     margin-top: 6px;
+    
+    padding-left: 15px !important; 
+    padding-right: 25px !important; 
+    box-sizing: border-box !important;
 }
-
-.privacy {
-    font-size: 14.5px;
+.privacy-note {
+    font-size: 17px;
     font-style: italic;
-    color: #555;
-    font-weight: bold;
+    color: #444;
+    
+    /* RIGHT SHIFT ALIGNMENT */
+    padding-left: 15px !important; 
 }
-
-.red-btn {
+/* ELONGATED RED SUBMIT BUTTON - BOLD WITH SPACE */
+.submit-red-btn {
     background: #990000;
     color: #fff;
     border: none;
-    padding: 10px 46px;
-    font-size: 18px;
-    font-weight: bold;
     cursor: pointer;
+    text-transform: none;
+    
+    /* FONT SIZE & BOLD FIX */
+    font-size: 16px !important; 
+    font-weight:normal !important; /* TEXT KO BOLD KAR DIYA */
+    font-family: Arial, sans-serif;
+
+    /* KEY STRETCH FIX: Badi Paddings (Top-Bottom 10px, Left-Right 30px) */
+    padding: 10px 30px !important; 
+    
+    /* Center aligning text and arrow with space */
     display: flex;
     align-items: center;
-    gap: 12px;
-    box-shadow: 1px 2px 4px rgba(0,0,0,0.2);
+    justify-content: center;
+    gap: 8px !important; 
+    
+    /* Perfect right-alignment inside the row */
+    margin-right: 0 !important;
 }
-
-.red-btn span {
-    font-size: 10px;
-}
-/*
-                MIDDLE SECTION
-*/
-
 .mid-section{
     display:flex;
     justify-content:space-between;
@@ -4181,4 +4231,22 @@ body{
     width:30px !important;
 }
 
+}
+
+.q-badge {
+    position: relative !important;
+    top: -23px !important;         
+    left: 10px !important;        
+    margin-top: 0 !important;
+    display: inline-block !important;
+}
+
+
+.hero-right {
+    padding-top: 15px !important;    
+    box-sizing: border-box !important;
+}
+
+.form-header {
+    margin-top: 5px !important;
 }
