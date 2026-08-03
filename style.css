@@ -1,4 +1,13 @@
-/*
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden; 
+}/*
                 CSS 
 */
 
@@ -1435,10 +1444,63 @@ ul.nav li a {
 .mid-col h3 {
     font-size: 26px;
 }
+/* Tablet / Responsive Layout Adjustments */
+.col-dui {
+    position: relative !important;
+}
+
+/* 1. Charged with DUI Line */
+.col-dui::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 10% !important;
+    right: 10% !important;
+    bottom: 38px !important; 
+    height: 1px !important;
+    background: #bdb6b6 !important;
+    z-index: 1 !important;
+    pointer-events: none !important;
+}
+
+/* 2. LAW BLOG Row Relative Setup */
+.col-center .sub-row:first-of-type {
+    position: relative !important;
+}
+
+/* LAW BLOG Line (CLICK HERE button ke uper) */
+.col-center .sub-row:first-of-type::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 10% !important;
+    right: 10% !important;
+    bottom: 45px !important; 
+    height: 1px !important;
+    background: #a89e9e !important;
+    z-index: 1 !important;
+}
+
+/* 3. KEEFER LAW FIRM (Laptop Row) Relative Setup */
+.col-center .sub-row:last-of-type {
+    position: relative !important;
+}
+
+/* KEEFER LAW FIRM Line Fix (Laptop image ke ooper aur CLICK HERE ke neechay) */
+.col-center .sub-row:last-of-type::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 10% !important;
+    right: 10% !important;
+    top: -245px !important; /* Absolute top alignment se line laptop ke ooper text/button area mein shift ho jayegi */
+    bottom: auto !important;
+    height: 1px !important;
+    background: #9e9696 !important;
+    z-index: 1 !important;
+}
 
 .mid-col p {
     font-size: 15px;
 }
+
 
 /* Internal Rows & Content centering */
 .col-content,
@@ -1475,6 +1537,38 @@ ul.nav li a {
 .red-btn-small {
     margin: 10px auto !important;
     display: inline-block !important;
+}
+/* 2. LAW BLOG Row Relative Setup */
+.col-center .sub-row:first-of-type {
+    position: relative !important;
+}
+
+/* LAW BLOG Line (CLICK HERE button ke uper) */
+.col-center .sub-row:first-of-type::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 10% !important;
+    right: 10% !important;
+    bottom: 225px !important; 
+    height: 1px !important;
+    background: #a89e9e !important;
+    z-index: 1 !important;
+}
+/* CASE RESULTS Line ko CLICK HERE Button ke uper shift karne ke liye */
+.col-center .sub-row:last-of-type {
+    position: relative !important;
+}
+
+.col-center .sub-row:last-of-type::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 10% !important;
+    right: 10% !important;
+    top: 100px !important; 
+    bottom: auto !important;
+    height: 1px !important;
+    background: #9e9696 !important;
+    z-index: 1 !important;
 }
 /* ================= MAIN CONTENT ================= */
 
@@ -1780,10 +1874,21 @@ ul.nav li a {
     bottom: 36px;
 }
 /* Certificates line */
-.col-certs::after{
-    bottom: 38px !important;   /* Upar/Niche control */
-    left: 30px !important;     /* Left se start */
-    right: 30px !important;    /* Right se end */
+.col-certs {
+    position: relative !important;
+}
+
+.col-certs::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 10% !important;
+    right: 10% !important;
+    top: 160px !important; /* Top positioning line ko text ke niche bilkul button ke uper push kar de gi */
+    bottom: auto !important;
+    height: 1px !important;
+    background: #9e9696 !important;
+    border: none !important;
+    z-index: 1 !important;
 }
 
 .case-form .red-btn,
@@ -3880,7 +3985,7 @@ body .left-sidebar .practice-list li a {
     width: 100% !important; /* Button ko 1st banner ke button ki tarah wide karega */
     max-width: 100% !important;
     padding: 8px 15px !important;
-    font-size: 7px !important;
+    font-size: 14px !important;
     margin-top: 12px !important;
 }
     /* Mid Section & Main Content */
