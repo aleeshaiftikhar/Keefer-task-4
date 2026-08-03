@@ -1741,6 +1741,50 @@ ul.nav li a {
     box-sizing: border-box !important;
     margin-top: 4px !important;
 }
+.col-center .sub-row::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    border-bottom: 1px solid #cfcfcf;
+
+    bottom: -10px;   /* ↓ Niche lane ke liye */
+}
+.col-center .sub-row::after{
+    bottom: 208px !important;
+}
+.col-center .sub-row::after{
+    bottom: -20
+}
+.col-center .sub-row::after{
+    left: 0;
+    right: 0;
+}
+/* LEFT SIDE (DUI) */
+.col-dui{
+    position: relative;
+}
+
+.col-dui::after{
+    content: "";
+    position: absolute;
+    left: 35%;
+    right: 0;
+    bottom: 115px;   /* Is value ko badha/ghata kar line upar/niche karo */
+    border-top: 1px solid #bdbdbd;
+}
+.col-dui::after{
+    bottom: 140px;
+}
+.col-dui::after{
+    bottom: 36px;
+}
+/* Certificates line */
+.col-certs::after{
+    bottom: 38px !important;   /* Upar/Niche control */
+    left: 30px !important;     /* Left se start */
+    right: 30px !important;    /* Right se end */
+}
 
 .case-form .red-btn,
 .case-form button,
@@ -1765,26 +1809,6 @@ body .mid-section {
 /* ==========================================
    1. CHARGED WITH DUI (Top-Left Block)
    ========================================== */
-body .col-dui {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 10px;
-}
-
-body .col-dui h3 {
-    font-size: 24px;
-    font-weight: bold;
-    text-align: left !important;
-    margin: 0 0 4px 0;
-}
-
-body .col-dui h4 {
-    font-size: 20px;
-    color: #8b0000;
-    text-align: left !important;
-    margin: 0 0 8px 0;
-}
 
 /* Paragraph Text Controls */
 body .col-dui .col-content p {
@@ -2046,7 +2070,7 @@ body .main-content .left-sidebar > h3:first-of-type {
     margin: 0 0 10px 0 !important;
 }
 
-/* 2. Practice Buttons List (Bottom-Left) */
+/* Practice List Wrapper */
 body .main-content .left-sidebar .practice-list {
     grid-column: 1 / 2 !important;
     grid-row: 2 / 3 !important;
@@ -2058,6 +2082,34 @@ body .main-content .left-sidebar .practice-list {
     gap: 10px !important;
 }
 
+/* 1. Button Container (Grey Boxes) */
+body .main-content .left-sidebar .practice-list li,
+body .main-content .left-sidebar .practice-list a {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-decoration: none !important;
+    position: relative !important;
+}
+
+/* 2. Text aur Red Arrow ko ek line mein laane ke liye (Agar Red Arrow Image/Icon Alag Element Hai) */
+body .main-content .left-sidebar .practice-list .learn-more,
+body .main-content .left-sidebar .practice-list a span:last-child {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important; /* "LEARN MORE" aur Red Icon ke beech space */
+}
+
+/* 3. Red Arrow Icon Align Fix */
+body .main-content .left-sidebar .practice-list img,
+body .main-content .left-sidebar .practice-list .arrow-icon,
+body .main-content .left-sidebar .practice-list a::after {
+    display: inline-block !important;
+    vertical-align: middle !important;
+    margin: 0 !important;
+}
 /* ---------------- RIGHT SIDE ---------------- */
 
 /* 3. LEARN MORE ABOUT Heading (Top-Right) */
@@ -2371,6 +2423,50 @@ body .left-sidebar .practice-list li a {
     box-sizing: border-box !important;
     margin-top: 4px !important;
 }
+.col-center .sub-row::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    border-bottom: 1px solid #cfcfcf;
+
+    bottom: -10px;   /* ↓ Niche lane ke liye */
+}
+.col-center .sub-row::after{
+    bottom: 208px !important;
+}
+.col-center .sub-row::after{
+    bottom: -20
+}
+.col-center .sub-row::after{
+    left: 0;
+    right: 0;
+}
+/* LEFT SIDE (DUI) */
+.col-dui{
+    position: relative;
+}
+
+.col-dui::after{
+    content: "";
+    position: absolute;
+    left: 35%;
+    right: 0;
+    bottom: 115px;   /* Is value ko badha/ghata kar line upar/niche karo */
+    border-top: 1px solid #bdbdbd;
+}
+.col-dui::after{
+    bottom: 140px;
+}
+.col-dui::after{
+    bottom: 36px;
+}
+/* Certificates line */
+.col-certs::after{
+    bottom: 38px !important;   /* Upar/Niche control */
+    left: 30px !important;     /* Left se start */
+    right: 30px !important;    /* Right se end */
+}
 
 .case-form .red-btn,
 .case-form button,
@@ -2675,8 +2771,7 @@ body .main-content .left-sidebar > h3:first-of-type {
     text-align: center !important;
     margin: 0 0 10px 0 !important;
 }
-
-/* 2. Practice Buttons List (Bottom-Left) */
+/* Practice List Wrapper */
 body .main-content .left-sidebar .practice-list {
     grid-column: 1 / 2 !important;
     grid-row: 2 / 3 !important;
@@ -2686,6 +2781,35 @@ body .main-content .left-sidebar .practice-list {
     display: flex !important;
     flex-direction: column !important;
     gap: 10px !important;
+}
+
+/* 1. Button Container (Grey Boxes) */
+body .main-content .left-sidebar .practice-list li,
+body .main-content .left-sidebar .practice-list a {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-decoration: none !important;
+    position: relative !important;
+}
+
+/* 2. Text aur Red Arrow ko ek line mein laane ke liye (Agar Red Arrow Image/Icon Alag Element Hai) */
+body .main-content .left-sidebar .practice-list .learn-more,
+body .main-content .left-sidebar .practice-list a span:last-child {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important; /* "LEARN MORE" aur Red Icon ke beech space */
+}
+
+/* 3. Red Arrow Icon Align Fix */
+body .main-content .left-sidebar .practice-list img,
+body .main-content .left-sidebar .practice-list .arrow-icon,
+body .main-content .left-sidebar .practice-list a::after {
+    display: inline-block !important;
+    vertical-align: middle !important;
+    margin: 0 !important;
 }
 
 /* ---------------- RIGHT SIDE ---------------- */
@@ -3013,6 +3137,50 @@ body .left-sidebar .practice-list li a {
     font-size: 13px !important;
     margin-top: 8px !important;
 }
+.col-center .sub-row::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    border-bottom: 1px solid #cfcfcf;
+
+    bottom: -10px;   /* ↓ Niche lane ke liye */
+}
+.col-center .sub-row::after{
+    bottom: 208px !important;
+}
+.col-center .sub-row::after{
+    bottom: -20
+}
+.col-center .sub-row::after{
+    left: 0;
+    right: 0;
+}
+/* LEFT SIDE (DUI) */
+.col-dui{
+    position: relative;
+}
+
+.col-dui::after{
+    content: "";
+    position: absolute;
+    left: 35%;
+    right: 0;
+    bottom: 115px;   /* Is value ko badha/ghata kar line upar/niche karo */
+    border-top: 1px solid #bdbdbd;
+}
+.col-dui::after{
+    bottom: 140px;
+}
+.col-dui::after{
+    bottom: 36px;
+}
+/* Certificates line */
+.col-certs::after{
+    bottom: 38px !important;   /* Upar/Niche control */
+    left: 30px !important;     /* Left se start */
+    right: 30px !important;    /* Right se end */
+}
 /* ==========================================
    MID SECTION MAIN CONTAINER (GRID)
    ========================================== */
@@ -3308,8 +3476,7 @@ body .main-content .left-sidebar > h3:first-of-type {
     text-align: center !important;
     margin: 0 0 10px 0 !important;
 }
-
-/* 2. Practice Buttons List (Bottom-Left) */
+/* Practice List Wrapper */
 body .main-content .left-sidebar .practice-list {
     grid-column: 1 / 2 !important;
     grid-row: 2 / 3 !important;
@@ -3319,6 +3486,35 @@ body .main-content .left-sidebar .practice-list {
     display: flex !important;
     flex-direction: column !important;
     gap: 10px !important;
+}
+
+/* 1. Button Container (Grey Boxes) */
+body .main-content .left-sidebar .practice-list li,
+body .main-content .left-sidebar .practice-list a {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-decoration: none !important;
+    position: relative !important;
+}
+
+/* 2. Text aur Red Arrow ko ek line mein laane ke liye (Agar Red Arrow Image/Icon Alag Element Hai) */
+body .main-content .left-sidebar .practice-list .learn-more,
+body .main-content .left-sidebar .practice-list a span:last-child {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important; /* "LEARN MORE" aur Red Icon ke beech space */
+}
+
+/* 3. Red Arrow Icon Align Fix */
+body .main-content .left-sidebar .practice-list img,
+body .main-content .left-sidebar .practice-list .arrow-icon,
+body .main-content .left-sidebar .practice-list a::after {
+    display: inline-block !important;
+    vertical-align: middle !important;
+    margin: 0 !important;
 }
 
 /* ---------------- RIGHT SIDE ---------------- */
@@ -3684,7 +3880,7 @@ body .left-sidebar .practice-list li a {
     width: 100% !important; /* Button ko 1st banner ke button ki tarah wide karega */
     max-width: 100% !important;
     padding: 8px 15px !important;
-    font-size: 14px !important;
+    font-size: 7px !important;
     margin-top: 12px !important;
 }
     /* Mid Section & Main Content */
@@ -3784,17 +3980,25 @@ body .left-sidebar .practice-list li a {
     width:100%;
 
 }
-
-.confidential-stamp{
-
-    position:static;
-
-    transform:none;
-
-    margin:20px auto;
-
+/* 1. Input Box Ki Width Choti Karein (Space Banane Ke Liye) */
+.case-form .form-row input {
+    width: 140px !important;            /* Input box width thori kam ki */
+    max-width: 50% !important;
 }
 
+/* 2. Confidential Stamp Ko Right-Side Border Par Push Karein */
+.confidential-stamp {
+    position: absolute !important;
+    width: 90px !important;              /* Size thora compact kiya */
+    height: auto !important;
+    
+    top: 110px !important;               /* NAME/EMAIL rows ke right mein center alignment */
+    right: 0px !important;               /* Stamp ko border ke paas push kar diya */
+    
+    transform: rotate(-13deg) !important;
+    z-index: 5 !important;
+    pointer-events: none !important;
+}
 }
 
 /* =========================
